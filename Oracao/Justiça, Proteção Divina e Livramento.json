@@ -1,0 +1,126 @@
+{
+  "lote": 5,
+  "tema_principal": "Justiça e Proteção Divina",
+  "oracoes": [
+    {
+      "id": 81,
+      "titulo": "Oração contra Ciladas e Armadilhas",
+      "texto": "Senhor, livra-me do laço do passarinheiro e da peste perniciosa. Que toda armadilha preparada contra meus pés seja desfeita pelo Teu poder antes que eu dê o próximo passo.",
+      "tags": ["livramento", "proteção", "segurança"]
+    },
+    {
+      "id": 82,
+      "titulo": "Justiça contra a Opressão",
+      "texto": "Deus, Tu és o justo Juiz. Levanta-Te em favor daqueles que são injustiçados. Que a verdade prevaleça e que o opressor não encontre descanso até que a justiça seja estabelecida.",
+      "tags": ["justiça", "verdade", "intercessão"]
+    },
+    {
+      "id": 83,
+      "titulo": "Blindagem contra Calúnia",
+      "texto": "Pai, protege minha reputação e minha honra. Que toda língua que se levantar contra mim em juízo seja condenada. Que a Tua luz dissipe toda mentira e fofoca.",
+      "tags": ["honra", "proteção", "fofoca"]
+    },
+    {
+      "id": 84,
+      "titulo": "Livramento de Acidentes",
+      "texto": "Senhor, coloco um anjo de guarda à frente do meu caminho. Livra-me de colisões, de assaltos e de qualquer perigo visível ou invisível durante meus trajetos.",
+      "tags": ["viagem", "segurança", "transito"]
+    },
+    {
+      "id": 85,
+      "titulo": "Pelo Sangue de Jesus sobre a Porta",
+      "texto": "Como os israelitas no Egito, eu passo o sangue do Cordeiro sobre os umbrais da minha vida. Que o destruidor passe longe e que haja vida e paz no meu território.",
+      "tags": ["sangue de jesus", "proteção", "lar"]
+    },
+    {
+      "id": 86,
+      "titulo": "Oração do Salmo 121",
+      "texto": "Elevo os meus olhos para os montes: de onde me virá o socorro? O meu socorro vem do Senhor. Ele não permitirá que meu pé vacile, pois Ele é quem me guarda.",
+      "tags": ["salmos", "socorro", "fé"]
+    },
+    {
+      "id": 87,
+      "titulo": "Proteção para Crianças e Escola",
+      "texto": "Deus, guarda nossas crianças no ambiente escolar. Proteja-as de más influências, de violência e de qualquer ideologia que as afaste da Tua pureza.",
+      "tags": ["escola", "crianças", "filhos"]
+    },
+    {
+      "id": 88,
+      "titulo": "Contra a Inveja e o Olho Grande",
+      "texto": "Senhor, que a inveja alheia não encontre solo fértil em minha vida. O que Tu abençoas, ninguém amaldiçoa. Sou guardado pela Tua destra fiel.",
+      "tags": ["inveja", "bênção", "vitória"]
+    },
+    {
+      "id": 89,
+      "titulo": "Livramento de Más Companhias",
+      "texto": "Pai, afasta de perto de mim e da minha família as pessoas que vêm com intenções malignas ou fingidas. Dá-me discernimento para reconhecer o lobo em pele de cordeiro.",
+      "tags": ["amizades", "discernimento", "afastamento"]
+    },
+    {
+      "id": 90,
+      "titulo": "Justiça em Processos Judiciais",
+      "texto": "Senhor, coloco este processo nas Tuas mãos. Que o coração do juiz e dos advogados seja inclinado à verdade. Que o que é meu por direito chegue às minhas mãos.",
+      "tags": ["causas na justiça", "direito", "vitória"]
+    },
+    {
+      "id": 91,
+      "titulo": "Pelo Livramento da Violência Urbana",
+      "texto": "Deus, clamamos por nossa cidade. Livra-nos da bala perdida, do assalto e da maldade dos homens cruéis. Que a Tua paz reine em nossas ruas.",
+      "tags": ["segurança pública", "cidade", "paz"]
+    },
+    {
+      "id": 92,
+      "titulo": "Oração de Retaguarda",
+      "texto": "Senhor, sê a minha vanguarda e também a minha retaguarda. Protege-me por onde eu já passei e por onde ainda vou passar. Estás em todo lugar.",
+      "tags": ["proteção", "onipresença", "guarda"]
+    },
+    {
+      "id": 93,
+      "titulo": "Contra Perseguição no Trabalho",
+      "texto": "Pai, se houver alguém tramando minha queda no trabalho, confunde os seus planos. Que eu seja exaltado diante daqueles que desejam meu mal.",
+      "tags": ["trabalho", "carreira", "perseguição"]
+    },
+    {
+      "id": 94,
+      "titulo": "Proteção do Sono e da Noite",
+      "texto": "Não temerei o pavor noturno, nem a seta que voa de dia. Durmo em paz pois o Senhor me sustenta e Seus anjos fazem guarda ao redor da minha cama.",
+      "tags": ["sono", "descanso", "noite"]
+    },
+    {
+      "id": 95,
+      "titulo": "Pela Integridade Física",
+      "texto": "Senhor, guarda meus ossos e meus órgãos. Que meu corpo físico seja preservado de quedas, fraturas ou qualquer dano acidental. Sou Teu templo.",
+      "tags": ["saúde", "integridade", "templo"]
+    },
+    {
+      "id": 96,
+      "titulo": "Livramento de Falsos Profetas",
+      "texto": "Pai, protege minha fé de doutrinas enganosas. Que eu não seja levado por qualquer vento de ensino, mas permaneça firme na rocha da Tua sã doutrina.",
+      "tags": ["fé", "doutrina", "igreja"]
+    },
+    {
+      "id": 97,
+      "titulo": "Oração por Proteção Digital",
+      "texto": "Senhor, guarda também minha vida virtual. Protege meus dados, minhas contas e minha imagem de golpes, hackers ou exposição maldosa.",
+      "tags": ["tecnologia", "segurança digital", "privacidade"]
+    },
+    {
+      "id": 98,
+      "titulo": "Justiça para os Pobres e Necessitados",
+      "texto": "Deus, olha para o aflito e o necessitado. Que a justiça social e a Tua provisão alcancem aqueles que não têm voz. Usa-nos como Teus braços na terra.",
+      "tags": ["social", "ajuda", "compaixão"]
+    },
+    {
+      "id": 99,
+      "titulo": "Contra o Espírito de Morte",
+      "texto": "Em nome de Jesus, eu repreendo todo espírito de morte prematura ou tragédia na minha linhagem. Escolho a vida e a vida em abundância que Cristo prometeu.",
+      "tags": ["vida", "libertação", "morte"]
+    },
+    {
+      "id": 100,
+      "titulo": "Selo de Proteção Diária",
+      "texto": "Ao sair e ao entrar, sou abençoado. O Senhor guarda minha saída e minha entrada, desde agora e para sempre. Amém.",
+      "tags": ["bênção", "rotina", "finalização"]
+    }
+  ]
+}

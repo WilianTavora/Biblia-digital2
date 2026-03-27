@@ -1,0 +1,126 @@
+{
+  "lote": 6,
+  "tema_principal": "Cura da Alma e Saúde Mental",
+  "oracoes": [
+    {
+      "id": 101,
+      "titulo": "Alívio no Momento da Crise",
+      "texto": "Senhor, meu coração está acelerado e o medo tenta me paralisar. Eu clamo agora: aquieta minha tempestade interna. Tu és o meu porto seguro e minha paz real.",
+      "tags": ["ansiedade", "pânico", "paz"]
+    },
+    {
+      "id": 102,
+      "titulo": "Cura da Tristeza Profunda",
+      "texto": "Pai, retira esse peso que aperta meu peito. Transforma meu lamento em dança e minha tristeza em alegria que vem do Teu Espírito, que é minha força.",
+      "tags": ["depressão", "alegria", "conserto"]
+    },
+    {
+      "id": 103,
+      "titulo": "Libertação do Medo do Futuro",
+      "texto": "Deus, eu entrego o amanhã em Tuas mãos. Se Tu cuidas dos lírios do campo, quanto mais de mim? Descanso na certeza de que o Teu futuro para mim é de paz.",
+      "tags": ["futuro", "descanso", "provisão"]
+    },
+    {
+      "id": 104,
+      "titulo": "Restauração da Autoestima",
+      "texto": "Senhor, ajuda-me a me enxergar com os Teus olhos. Sou Tua obra-prima, criado à Tua imagem. Cura as feridas da rejeição e me faz sentir amado(a) por Ti.",
+      "tags": ["identidade", "amor próprio", "cura interior"]
+    },
+    {
+      "id": 105,
+      "titulo": "Paz para uma Noite de Sono",
+      "texto": "Pai, eu deito e durmo em paz, pois só Tu me fazes repousar seguro. Afasta pensamentos intrusivos e me dá um sono reparador no Teu colo.",
+      "tags": ["insônia", "sono", "tranquilidade"]
+    },
+    {
+      "id": 106,
+      "titulo": "Cura do Sentimento de Solidão",
+      "texto": "Jesus, Tu prometeste estar comigo todos os dias até o fim. Quando eu me sentir só, lembra-me da Tua presença doce que preenche todo vazio.",
+      "tags": ["solidão", "companhia", "presença"]
+    },
+    {
+      "id": 107,
+      "titulo": "Libertação da Culpa e Condenação",
+      "texto": "Senhor, se Tu já me perdoaste, ajuda-me a me perdoar. Eu aceito o Teu sacrifício na cruz e declaro que nenhuma condenação há para quem está em Cristo.",
+      "tags": ["perdão", "culpa", "liberdade"]
+    },
+    {
+      "id": 108,
+      "titulo": "Fortalecimento contra o Esgotamento",
+      "texto": "Pai, estou cansado e sobrecarregado. Venho a Ti para encontrar descanso para minha alma. Troca meu fardo pesado pelo Teu fardo leve.",
+      "tags": ["burnout", "cansaço", "renovo"]
+    },
+    {
+      "id": 109,
+      "titulo": "Oração pela Clareza Mental",
+      "texto": "Espírito Santo, sopra sobre minha mente. Remove a confusão, as dúvidas e o nevoeiro mental. Dá-me foco e discernimento para decidir o que é correto.",
+      "tags": ["mente", "decisão", "clareza"]
+    },
+    {
+      "id": 110,
+      "titulo": "Cura de Traumas de Infância",
+      "texto": "Deus, toca nas memórias que ainda doem. Cura a criança ferida dentro de mim e remove toda marca de abuso, abandono ou dor do passado.",
+      "tags": ["passado", "cura interior", "libertação"]
+    },
+    {
+      "id": 111,
+      "titulo": "Paciência no Processo de Cura",
+      "texto": "Senhor, nem tudo se resolve num estalar de dedos. Dá-me paciência para caminhar o processo de cura, confiando que Tu estás trabalhando nos detalhes.",
+      "tags": ["paciência", "processo", "esperança"]
+    },
+    {
+      "id": 112,
+      "titulo": "Libertação do Perfeccionismo",
+      "texto": "Pai, ajuda-me a entender que não preciso ser perfeito para ser amado por Ti. Que eu encontre minha satisfação na Tua graça, não no meu desempenho.",
+      "tags": ["aceitação", "graça", "pressão"]
+    },
+    {
+      "id": 113,
+      "titulo": "Oração contra Pensamentos de Morte",
+      "texto": "Em nome de Jesus, eu repreendo todo espírito de morte. Escolho a vida! Declaro que viverei para contar as obras do Senhor na terra dos viventes.",
+      "tags": ["vida", "batalha espiritual", "vencer"]
+    },
+    {
+      "id": 114,
+      "titulo": "Cura da Inveja e Comparação",
+      "texto": "Senhor, limpa meu coração do desejo de ter o que é do outro. Que eu seja grato pelo que tenho e me alegre com o sucesso do meu próximo.",
+      "tags": ["gratidão", "coração limpo", "paz"]
+    },
+    {
+      "id": 115,
+      "titulo": "Domínio Próprio sobre a Ira",
+      "texto": "Espírito Santo, ajuda-me a ser tardio em irar-me. Que minhas reações sejam baseadas no amor e na mansidão, e não no impulso da carne.",
+      "tags": ["ira", "mansidão", "controle"]
+    },
+    {
+      "id": 116,
+      "titulo": "Alívio para o Estresse Diário",
+      "texto": "Deus, em meio à correria, eu paro um minuto para Te adorar. Que essa pausa renove meu espírito e me dê forças para terminar o dia com serenidade.",
+      "tags": ["estresse", "equilíbrio", "pausa"]
+    },
+    {
+      "id": 117,
+      "titulo": "Cura da Dependência Emocional",
+      "texto": "Senhor, que minha felicidade não dependa de pessoas, mas de Ti. Cura minha carência e me ensina a ser completo na Tua presença.",
+      "tags": ["liberdade", "dependência", "emocional"]
+    },
+    {
+      "id": 118,
+      "titulo": "Oração pela Saúde da Memória",
+      "texto": "Pai, fortalece minhas funções cognitivas. Que minha memória seja preservada e minha mente permaneça lúcida para aprender e ensinar Tua Palavra.",
+      "tags": ["mente", "memória", "saúde"]
+    },
+    {
+      "id": 119,
+      "titulo": "Consolo na Perda e no Luto",
+      "texto": "Senhor, sê o meu consolo. Enxuga minhas lágrimas e me dá a esperança da eternidade. Que a Tua paz guarde meu coração neste momento de dor.",
+      "tags": ["luto", "consolo", "esperança"]
+    },
+    {
+      "id": 120,
+      "titulo": "Blindagem da Sanidade Mental",
+      "texto": "Deus, eu consagro meu sistema nervoso a Ti. Que eu tenha equilíbrio emocional e sanidade, mesmo diante das maiores pressões da vida. Amém.",
+      "tags": ["sanidade", "proteção", "equilíbrio"]
+    }
+  ]
+}

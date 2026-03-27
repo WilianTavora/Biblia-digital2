@@ -1,0 +1,126 @@
+{
+  "lote": 13,
+  "tema_principal": "Orações Diárias de Bom Dia e Boa Noite",
+  "oracoes": [
+    {
+      "id": 241,
+      "titulo": "Consagração do Amanhecer",
+      "texto": "Senhor, obrigado por este novo dia. Entrego minhas primeiras horas a Ti. Que cada palavra minha e cada pensamento sejam para Tua glória hoje.",
+      "tags": ["bom dia", "manhã", "entrega"]
+    },
+    {
+      "id": 242,
+      "titulo": "Gratidão pelo Descanso",
+      "texto": "Pai, obrigado pela noite de sono e pelo renovo das minhas forças. Entro neste dia confiando que a Tua misericórdia me acompanhará em cada passo.",
+      "tags": ["gratidão", "manhã", "renovo"]
+    },
+    {
+      "id": 243,
+      "titulo": "Pedido de Proteção ao Sair",
+      "texto": "Deus, ao sair de casa agora, peço que Teus anjos me guardem no caminho. Livra-me de todo mal e guia meus pés para lugares de paz.",
+      "tags": ["proteção", "segurança", "saída"]
+    },
+    {
+      "id": 244,
+      "titulo": "Oração pela Produtividade Diária",
+      "texto": "Senhor, abençoa minhas tarefas de hoje. Que eu tenha foco, ânimo e sabedoria para realizar tudo com excelência, como se estivesse servindo a Ti.",
+      "tags": ["trabalho", "produtividade", "foco"]
+    },
+    {
+      "id": 245,
+      "titulo": "Ação de Graças pelo Café da Manhã",
+      "texto": "Obrigado, Pai, pelo alimento em minha mesa. Que a Tua provisão nunca falte em meu lar e que meu coração seja sempre grato pela Tua fidelidade.",
+      "tags": ["gratidão", "alimento", "provisão"]
+    },
+    {
+      "id": 246,
+      "titulo": "Oração de Meio de Dia",
+      "texto": "Senhor, renova meu vigor neste intervalo. Que o estresse da manhã seja dissipado e que a tarde seja ainda mais produtiva e abençoada.",
+      "tags": ["meio-dia", "descanso", "renovo"]
+    },
+    {
+      "id": 247,
+      "titulo": "Paz Diante dos Imprevistos",
+      "texto": "Pai, se algo sair do meu controle hoje, ajuda-me a lembrar que tudo está no Teu controle. Dá-me calma e serenidade para lidar com os desafios.",
+      "tags": ["paz", "serenidade", "confiança"]
+    },
+    {
+      "id": 248,
+      "titulo": "Oração por um Encontro Abençoado",
+      "texto": "Deus, prepara as pessoas com quem vou falar hoje. Que as conversas sejam produtivas e que eu possa transmitir o Teu amor através do meu sorriso.",
+      "tags": ["relacionamentos", "influência", "amor"]
+    },
+    {
+      "id": 249,
+      "titulo": "Gratidão pelo Sol e pela Vida",
+      "texto": "Senhor, louvo-Te pela beleza da Tua criação. Obrigado pelo sol que brilha e pela vida que pulsa em mim. É um privilégio viver mais um dia.",
+      "tags": ["louvor", "natureza", "vida"]
+    },
+    {
+      "id": 250,
+      "titulo": "Oração de Retorno para Casa",
+      "texto": "Obrigado, Senhor, por me trazer de volta ao meu lar em segurança. Deixo as preocupações do trabalho lá fora e entro em casa com paz.",
+      "tags": ["lar", "segurança", "retorno"]
+    },
+    {
+      "id": 251,
+      "titulo": "Reflexão do Fim de Tarde",
+      "texto": "Pai, ao pôr do sol, agradeço por todas as vitórias alcançadas hoje. Perdoa-me se falhei em algo e me ajuda a ser melhor amanhã.",
+      "tags": ["reflexão", "tarde", "arrependimento"]
+    },
+    {
+      "id": 252,
+      "titulo": "Gratidão pela Família Reunida",
+      "texto": "Senhor, obrigado pelo privilégio de estar com as pessoas que amo esta noite. Abençoa nossa conversa e nossa união ao redor da mesa.",
+      "tags": ["família", "união", "noite"]
+    },
+    {
+      "id": 253,
+      "titulo": "Oração para uma Noite Tranquila",
+      "texto": "Pai, deposito aos Teus pés todos os pesos deste dia. Eu me desfaço da ansiedade e recebo o Teu descanso profundo para minha mente.",
+      "tags": ["boa noite", "descanso", "paz"]
+    },
+    {
+      "id": 254,
+      "titulo": "Entrega do Amanhã",
+      "texto": "Deus, eu não sei o que o amanhã trará, mas sei que Tu já estás lá. Entrego meu futuro em Tuas mãos e durmo em paz.",
+      "tags": ["futuro", "confiança", "noite"]
+    },
+    {
+      "id": 255,
+      "titulo": "Blindagem do Lar à Noite",
+      "texto": "Senhor, guarda as portas e janelas deste lar. Que Teus anjos façam uma sentinela ao redor de nós enquanto repousamos em segurança.",
+      "tags": ["proteção", "lar", "noite"]
+    },
+    {
+      "id": 256,
+      "titulo": "Gratidão pela Saúde",
+      "texto": "Obrigado, Senhor, por terminar o dia com saúde. Agradeço pelo bom funcionamento do meu corpo e pela mente sã que Tu me conservas.",
+      "tags": ["saúde", "gratidão", "corpo"]
+    },
+    {
+      "id": 257,
+      "titulo": "Oração contra Pesadelos",
+      "texto": "Pai, santifica meus sonhos. Que meu subconsciente seja guardado por Ti e que meu sono seja livre de qualquer perturbação ou medo.",
+      "tags": ["sono", "proteção", "sonhos"]
+    },
+    {
+      "id": 258,
+      "titulo": "Ação de Graças pelas Respostas do Dia",
+      "texto": "Senhor, obrigado pelas portas que se abriram e até pelas que se fecharam hoje. Confio que o Teu 'não' também é um sinal de cuidado.",
+      "tags": ["confiança", "gratidão", "respostas"]
+    },
+    {
+      "id": 259,
+      "titulo": "Oração de Louvor antes de Dormir",
+      "texto": "Tu és Santo, Deus. Antes de fechar os olhos, quero Te dizer que Te amo e que minha vida faz sentido porque Tu és o centro dela.",
+      "tags": ["adoração", "amor", "noite"]
+    },
+    {
+      "id": 260,
+      "titulo": "Selo de Paz sobre a Cama",
+      "texto": "Em paz me deito e logo pego no sono, pois só Tu, Senhor, me fazes repousar seguro. Amém e boa noite.",
+      "tags": ["salmos", "descanso", "finalização"]
+    }
+  ]
+}

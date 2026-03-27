@@ -1,0 +1,126 @@
+{
+  "lote": 8,
+  "tema_principal": "Sabedoria, Decisões e Estudos",
+  "oracoes": [
+    {
+      "id": 141,
+      "titulo": "Pedido de Sabedoria de Tiago 1:5",
+      "texto": "Senhor, Tua Palavra diz que se alguém tem falta de sabedoria, deve pedir a Ti. Eu peço agora: dá-me sabedoria generosa para conduzir minha vida e meus projetos.",
+      "tags": ["sabedoria", "promessa", "direção"]
+    },
+    {
+      "id": 142,
+      "titulo": "Clareza para Tomar Decisões",
+      "texto": "Pai, estou diante de uma encruzilhada. Retira toda confusão do meu espírito e ilumina o caminho que devo seguir. Que a Tua paz seja o árbitro no meu coração.",
+      "tags": ["decisão", "escolhas", "paz"]
+    },
+    {
+      "id": 143,
+      "titulo": "Oração pelo Foco nos Estudos",
+      "texto": "Deus, ajuda-me a concentrar e absorver o conhecimento. Afasta as distrações e abre meu entendimento para que eu aprenda com facilidade e retenha o que é útil.",
+      "tags": ["estudos", "foco", "aprendizado"]
+    },
+    {
+      "id": 144,
+      "titulo": "Sabedoria nas Palavras",
+      "texto": "Senhor, põe uma guarda na minha boca. Que minhas palavras sejam sábias, oportunas e tragam vida a quem ouve, evitando discussões inúteis.",
+      "tags": ["falar", "prudência", "sabedoria"]
+    },
+    {
+      "id": 145,
+      "titulo": "Discernimento entre o Bem e o Mal",
+      "texto": "Pai, vivemos tempos difíceis. Dá-me um espírito de discernimento para não ser enganado por falsas aparências e para sempre escolher o que Te agrada.",
+      "tags": ["discernimento", "verdade", "espiritualidade"]
+    },
+    {
+      "id": 146,
+      "titulo": "Oração antes de uma Prova",
+      "texto": "Espírito Santo, traz à memória tudo o que estudei. Acalma meu coração e dá-me clareza mental para responder cada questão com precisão e calma.",
+      "tags": ["provas", "memória", "calma"]
+    },
+    {
+      "id": 147,
+      "titulo": "Sabedoria Financeira",
+      "texto": "Senhor, ensina-me a administrar os recursos que Tu me dás. Que eu seja um bom mordomo, evitando desperdícios e investindo no que tem valor eterno.",
+      "tags": ["finanças", "mordomia", "equilíbrio"]
+    },
+    {
+      "id": 148,
+      "titulo": "Direção para Novos Projetos",
+      "texto": "Deus, apresento-Te meus planos. Se eles não estiverem alinhados à Tua vontade, frustra-os; mas se forem Teus, abre as portas e dá-me a estratégia certa.",
+      "tags": ["planejamento", "estratégia", "vontade de deus"]
+    },
+    {
+      "id": 149,
+      "titulo": "Mente Aberta para Novos Conhecimentos",
+      "texto": "Pai, renova minha capacidade de aprender. Que eu nunca seja soberbo ao ponto de achar que sei tudo, mas que eu cresça em graça e conhecimento diariamente.",
+      "tags": ["aprendizado", "humildade", "crescimento"]
+    },
+    {
+      "id": 150,
+      "titulo": "Proteção contra Ideologias Enganosas",
+      "texto": "Senhor, guarda minha mente no ambiente acadêmico. Que eu saiba filtrar o que recebo e que minha fé permaneça inabalável diante de questionamentos humanos.",
+      "tags": ["faculdade", "fé", "proteção"]
+    },
+    {
+      "id": 151,
+      "titulo": "Sabedoria para Liderar",
+      "texto": "Deus, se me colocaste em posição de liderança, dá-me um coração humilde e uma mente perspicaz. Que eu lidere pelo exemplo e com amor cristão.",
+      "tags": ["liderança", "exemplo", "serviço"]
+    },
+    {
+      "id": 152,
+      "titulo": "Oração pela Memória e Retenção",
+      "texto": "Senhor, fortalece minhas funções cognitivas. Que o conhecimento que adquiro seja guardado e usado no momento oportuno para a Tua glória.",
+      "tags": ["memória", "cognição", "estudos"]
+    },
+    {
+      "id": 153,
+      "titulo": "Paciência com Processos Lentos",
+      "texto": "Pai, nem todo aprendizado é rápido. Dá-me perseverança para continuar estudando e praticando, sabendo que a constância gera o domínio.",
+      "tags": ["perseverança", "constância", "domínio"]
+    },
+    {
+      "id": 154,
+      "titulo": "Discernimento em Relacionamentos",
+      "texto": "Deus, dá-me sabedoria para escolher minhas amizades e parcerias. Que eu ande com sábios para me tornar sábio também, conforme a Tua Palavra.",
+      "tags": ["amizades", "conselho", "relacionamentos"]
+    },
+    {
+      "id": 155,
+      "titulo": "Oração pela Criatividade Divina",
+      "texto": "Espírito Santo, Tu és o Criador. Sopra em mim ideias originais e soluções que ninguém mais viu. Que meu trabalho reflita a Tua excelência.",
+      "tags": ["criatividade", "inovação", "trabalho"]
+    },
+    {
+      "id": 156,
+      "titulo": "Sabedoria para Pais e Educadores",
+      "texto": "Senhor, dá discernimento aos que ensinam. Que as palavras usadas para instruir a próxima geração sejam cheias de graça, verdade e autoridade divina.",
+      "tags": ["ensino", "educação", "pais"]
+    },
+    {
+      "id": 157,
+      "titulo": "Pelo Equilíbrio entre Estudo e Descanso",
+      "texto": "Pai, ajuda-me a não ser negligente nem obcecado. Ensina-me o ritmo do descanso e do trabalho para que minha mente não adoeça.",
+      "tags": ["equilíbrio", "saúde mental", "descanso"]
+    },
+    {
+      "id": 158,
+      "titulo": "Oração para Entender a Bíblia",
+      "texto": "Espírito Santo, Tu és o autor das Escrituras. Abre meu entendimento para que, ao ler a Bíblia, eu compreenda os mistérios e as orientações para minha vida.",
+      "tags": ["bíblia", "revelação", "entendimento"]
+    },
+    {
+      "id": 159,
+      "titulo": "Sabedoria para Resolver Conflitos",
+      "texto": "Senhor, dá-me a mansidão e as palavras certas para apaziguar brigas e trazer soluções em ambientes de tensão. Faz de mim um pacificador.",
+      "tags": ["conflitos", "paz", "sabedoria"]
+    },
+    {
+      "id": 160,
+      "titulo": "Consagração da Carreira Acadêmica",
+      "texto": "Deus, dedico meus diplomas, títulos e conhecimentos a Ti. Que tudo o que eu aprender sirva para expandir o Teu Reino e abençoar a humanidade.",
+      "tags": ["carreira", "propósito", "consagração"]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "devocionais": [
+    {
+      "id": 21,
+      "titulo": "Coragem no Medo",
+      "referencia": "Josué 1:9",
+      "texto": "Não to mandei eu? Sê forte e corajoso; não temas, nem te espantes.",
+      "aplicacao": "Identifique o que te paralisa hoje e dê um passo de fé, sabendo que Deus vai à frente.",
+      "oracao": "Senhor, retira o medo do meu coração e enche-me com Tua coragem. Amém."
+    },
+    {
+      "id": 22,
+      "titulo": "O Poder da Espera",
+      "referencia": "Isaías 40:31",
+      "texto": "Os que esperam no Senhor renovarão as suas forças e voarão como águias.",
+      "aplicacao": "Não tente apressar o tempo de Deus; use a espera para se fortalecer na oração.",
+      "oracao": "Pai, ensina-me a confiar no Teu tempo, que é perfeito. Amém."
+    },
+    {
+      "id": 23,
+      "titulo": "Semente de Bondade",
+      "referencia": "Gálatas 6:9",
+      "texto": "E não nos cansemos de fazer o bem, pois no tempo próprio colheremos.",
+      "aplicacao": "Faça um favor a alguém hoje sem esperar nada em troca.",
+      "oracao": "Senhor, que eu seja um canal de bênção e bondade por onde eu passar. Amém."
+    },
+    {
+      "id": 24,
+      "titulo": "Coração Puro",
+      "referencia": "Mateus 5:8",
+      "texto": "Bem-aventurados os limpos de coração, porque eles verão a Deus.",
+      "aplicacao": "Avalie suas motivações: você faz o que é certo para ser visto ou para agradar a Deus?",
+      "oracao": "Cria em mim, ó Deus, um coração puro e renova um espírito reto. Amém."
+    },
+    {
+      "id": 25,
+      "titulo": "Alegria Constante",
+      "referencia": "Neemias 8:10",
+      "texto": "Não vos entristeçais, porque a alegria do Senhor é a vossa força.",
+      "aplicacao": "Sorria para alguém e lembre-se que a alegria real vem da salvação, não do dinheiro.",
+      "oracao": "Senhor, que a Tua alegria seja o combustível para o meu dia. Amém."
+    },
+    {
+      "id": 26,
+      "titulo": "Fidelidade no Pouco",
+      "referencia": "Lucas 16:10",
+      "texto": "Quem é fiel no pouco também é fiel no muito.",
+      "aplicacao": "Execute sua tarefa mais simples hoje com excelência, como se fosse para Deus.",
+      "oracao": "Pai, ajuda-me a ser zeloso com o que Tu já colocaste em minhas mãos. Amém."
+    },
+    {
+      "id": 27,
+      "titulo": "Refúgio Seguro",
+      "referencia": "Salmos 46:1",
+      "texto": "Deus é o nosso refúgio e fortaleza, socorro bem presente na angústia.",
+      "aplicacao": "Quando se sentir pressionado, pare e declare: 'Deus é meu castelo forte'.",
+      "oracao": "Senhor, obrigado por ser meu abrigo seguro em dias difíceis. Amém."
+    },
+    {
+      "id": 28,
+      "titulo": "Transformação Mental",
+      "referencia": "Romanos 12:2",
+      "texto": "Não vos conformeis com este mundo, mas transformai-vos pela renovação da mente.",
+      "aplicacao": "Troque um pensamento negativo recorrente por uma promessa bíblica.",
+      "oracao": "Pai, renova minha forma de pensar conforme a Tua vontade. Amém."
+    },
+    {
+      "id": 29,
+      "titulo": "Amor ao Próximo",
+      "referencia": "1 João 4:7",
+      "texto": "Amemo-nos uns aos outros, porque o amor procede de Deus.",
+      "aplicacao": "Ouça alguém com atenção hoje, dedicando tempo real àquela pessoa.",
+      "oracao": "Senhor, ajuda-me a amar as pessoas como Tu as amas. Amém."
+    },
+    {
+      "id": 30,
+      "titulo": "Justiça e Paz",
+      "referencia": "Mateus 6:33",
+      "texto": "Buscai primeiro o Reino de Deus e a sua justiça, e tudo o mais vos será acrescentado.",
+      "aplicacao": "Coloque sua vida espiritual acima das suas metas financeiras hoje.",
+      "oracao": "Pai, que o Teu Reino venha em primeiro lugar na minha vida. Amém."
+    },
+    {
+      "id": 31,
+      "titulo": "Âncora da Alma",
+      "referencia": "Hebreus 6:19",
+      "texto": "Temos esta esperança como âncora da alma, firme e segura.",
+      "aplicacao": "Não deixe as notícias ruins abalarem sua estabilidade espiritual.",
+      "oracao": "Senhor, mantém minha alma ancorada na Tua fidelidade. Amém."
+    },
+    {
+      "id": 32,
+      "titulo": "Ouvir a Voz",
+      "referencia": "João 10:27",
+      "texto": "As minhas ovelhas ouvem a minha voz; eu as conheço, e elas me seguem.",
+      "aplicacao": "Desligue as distrações por 5 minutos para tentar ouvir o que Deus quer te dizer.",
+      "oracao": "Jesus, ajuda-me a distinguir a Tua voz entre tantos ruídos. Amém."
+    },
+    {
+      "id": 33,
+      "titulo": "Luz do Mundo",
+      "referencia": "Mateus 5:14",
+      "texto": "Vós sois a luz do mundo. Não se pode esconder uma cidade edificada sobre um monte.",
+      "aplicacao": "Tenha uma atitude positiva que contraste com o pessimismo ao seu redor.",
+      "oracao": "Senhor, que a minha vida reflita a Tua luz hoje. Amém."
+    },
+    {
+      "id": 34,
+      "titulo": "Verdadeira Riqueza",
+      "referencia": "Mateus 6:21",
+      "texto": "Porque onde estiver o teu tesouro, aí estará também o teu coração.",
+      "aplicacao": "Analise onde você tem gasto mais tempo e dinheiro: nas coisas da terra ou do céu?",
+      "oracao": "Pai, ensina-me a investir no que é eterno. Amém."
+    },
+    {
+      "id": 35,
+      "titulo": "Sustento na Prova",
+      "referencia": "1 Coríntios 10:13",
+      "texto": "Deus é fiel e não permitirá que sejais tentados além das vossas forças.",
+      "aplicacao": "Resista a um mau hábito hoje, confiando que Deus te deu escape.",
+      "oracao": "Obrigado por me fortalecer contra as tentações. Amém."
+    },
+    {
+      "id": 36,
+      "titulo": "Moderação e Equilíbrio",
+      "referencia": "2 Timóteo 1:7",
+      "texto": "Deus não nos deu espírito de covardia, mas de poder, de amor e de moderação.",
+      "aplicacao": "Mantenha o autocontrole em uma situação que normalmente te irritaria.",
+      "oracao": "Espírito Santo, sopra equilíbrio sobre as minhas emoções. Amém."
+    },
+    {
+      "id": 37,
+      "titulo": "A Força da União",
+      "referencia": "Eclesiastes 4:12",
+      "texto": "Um cordão de três dobras não se quebra tão depressa.",
+      "aplicacao": "Peça ajuda a um amigo ou mentor em algo que você está carregando sozinho.",
+      "oracao": "Senhor, obrigado pelas pessoas que colocaste ao meu lado. Amém."
+    },
+    {
+      "id": 38,
+      "titulo": "Humildade de Cristo",
+      "referencia": "Filipenses 2:3",
+      "texto": "Nada façais por ambição egoísta, mas considerai os outros superiores a vós mesmos.",
+      "aplicacao": "Ceda a vez ou dê preferência a alguém no trânsito ou na fila hoje.",
+      "oracao": "Pai, tira o orgulho do meu coração e ensina-me a servir. Amém."
+    },
+    {
+      "id": 39,
+      "titulo": "Cura e Restauração",
+      "referencia": "Jeremias 30:17",
+      "texto": "Pois te restaurarei a saúde e curarei as tuas chagas, diz o Senhor.",
+      "aplicacao": "Ore por uma ferida emocional antiga, entregando-a ao Médico dos Médicos.",
+      "oracao": "Senhor, restaura as áreas da minha vida que estão quebradas. Amém."
+    },
+    {
+      "id": 40,
+      "titulo": "A Grande Comissão",
+      "referencia": "Marcos 16:15",
+      "texto": "Ide por todo o mundo, pregai o evangelho a toda criatura.",
+      "aplicacao": "Sua vida é o primeiro evangelho que as pessoas leem. Viva com integridade.",
+      "oracao": "Usa meu testemunho para atrair outros a Ti. Amém."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "lote": 12,
+  "tema_principal": "Cura Interior e Libertação Emocional",
+  "oracoes": [
+    {
+      "id": 221,
+      "titulo": "Cura de Memórias Dolorosas",
+      "texto": "Senhor, visita meu passado e toca nas lembranças que ainda sangram. Peço que o Teu Espírito Santo traga cura onde houve trauma e paz onde houve dor.",
+      "tags": ["memórias", "passado", "cura"]
+    },
+    {
+      "id": 222,
+      "titulo": "Libertação do Medo da Rejeição",
+      "texto": "Pai, eu renuncio ao medo de ser rejeitado pelos homens. Declaro que minha aceitação vem de Ti e que sou amado incondicionalmente pelo Criador do universo.",
+      "tags": ["rejeição", "identidade", "liberdade"]
+    },
+    {
+      "id": 223,
+      "titulo": "Quebra de Cadeias de Amargura",
+      "texto": "Em nome de Jesus, eu arranco toda raiz de amargura do meu coração. Escolho perdoar quem me feriu e libero essas pessoas da dívida que tinham comigo.",
+      "tags": ["perdão", "amargura", "limpeza"]
+    },
+    {
+      "id": 224,
+      "titulo": "Restauração da Alegria de Viver",
+      "texto": "Senhor, retira de mim o espírito de angústia. Devolve-me o prazer nas coisas simples e a alegria da Tua salvação que me sustenta todos os dias.",
+      "tags": ["alegria", "vontade de viver", "renovo"]
+    },
+    {
+      "id": 225,
+      "titulo": "Cura da Carência Afetiva",
+      "texto": "Deus, preenche o vazio do meu peito com o Teu amor. Que eu não busque em pessoas aquilo que só a Tua presença pode satisfazer plenamente.",
+      "tags": ["carência", "amor de deus", "plenitude"]
+    },
+    {
+      "id": 226,
+      "titulo": "Libertação do Complexo de Inferioridade",
+      "texto": "Pai, eu rejeito toda mentira que diz que não tenho valor. Sou Teu filho(a), herdeiro(a) do Reino, e caminho com a dignidade que Cristo me deu.",
+      "tags": ["autoestima", "valor", "identidade"]
+    },
+    {
+      "id": 227,
+      "titulo": "Cura de Traumas de Abandono",
+      "texto": "Senhor, Tu prometeste nunca me deixar nem me desamparar. Cura a ferida de quem foi deixado para trás e traz segurança ao meu espírito.",
+      "tags": ["abandono", "segurança", "consolo"]
+    },
+    {
+      "id": 228,
+      "titulo": "Paz contra Pensamentos Obsessivos",
+      "texto": "Espírito Santo, toma o controle da minha imaginação. Que todo pensamento de derrota ou obsessão seja levado cativo à obediência de Cristo agora.",
+      "tags": ["mente", "foco", "paz"]
+    },
+    {
+      "id": 229,
+      "titulo": "Libertação do Orgulho Ferido",
+      "texto": "Senhor, ajuda-me a ser humilde de coração. Que meu valor não dependa do reconhecimento humano, mas da minha posição de servo diante de Ti.",
+      "tags": ["humildade", "caráter", "ego"]
+    },
+    {
+      "id": 230,
+      "titulo": "Cura da Ansiedade Crônica",
+      "texto": "Pai, eu lanço sobre Ti toda a minha ansiedade, pois sei que tens cuidado de mim. Substitui minha inquietação pela Tua paz que guarda o coração.",
+      "tags": ["ansiedade", "descanso", "confiança"]
+    },
+    {
+      "id": 231,
+      "titulo": "Restauração do Sono e da Mente",
+      "texto": "Deus, limpa minha mente antes de eu dormir. Que eu consiga descansar sem o peso das preocupações, confiando que Tu trabalhas enquanto eu durmo.",
+      "tags": ["sono", "descanso", "mente"]
+    },
+    {
+      "id": 232,
+      "titulo": "Libertação de Sentimentos de Inveja",
+      "texto": "Senhor, limpa meu olhar. Que eu aprenda a me alegrar com o crescimento do próximo e a ser grato pela colheita que Tu preparaste para mim.",
+      "tags": ["inveja", "gratidão", "coração"]
+    },
+    {
+      "id": 233,
+      "titulo": "Cura da Impaciência e do Estresse",
+      "texto": "Espírito Santo, cultiva em mim a longanimidade. Que eu saiba esperar o tempo certo de todas as coisas sem perder a paz ou a saúde emocional.",
+      "tags": ["paciência", "estresse", "equilíbrio"]
+    },
+    {
+      "id": 234,
+      "titulo": "Libertação de Palavras que Feriram",
+      "texto": "Pai, eu cancelo o efeito de todas as palavras malditas que ouvi na infância ou na vida adulta. Elas não definem quem eu sou; a Tua Palavra define.",
+      "tags": ["libertação", "identidade", "vitória"]
+    },
+    {
+      "id": 235,
+      "titulo": "Cura para o Coração Quebrantado",
+      "texto": "Senhor, Tu estás perto dos que têm o coração quebrantado. Sinto Teu abraço agora e peço que refaças os pedaços da minha alma com Teu amor.",
+      "tags": ["consolo", "amor", "restauração"]
+    },
+    {
+      "id": 236,
+      "titulo": "Libertação da Timidez Paralisante",
+      "texto": "Deus, não me deste espírito de covardia, mas de poder, amor e equilíbrio. Que eu avance com coragem para cumprir o meu chamado na terra.",
+      "tags": ["coragem", "ousadia", "timidez"]
+    },
+    {
+      "id": 237,
+      "titulo": "Cura do Desânimo com a Vida",
+      "texto": "Pai, sopra fôlego de vida sobre meu espírito. Que o desânimo saia e a esperança de um amanhã abençoado floresça novamente em meu ser.",
+      "tags": ["esperança", "ânimo", "vida"]
+    },
+    {
+      "id": 238,
+      "titulo": "Libertação de Padrões de Pensamento Negativos",
+      "texto": "Senhor, renovo minha mente hoje. Rejeito o pessimismo e declaro que tudo posso Naquele que me fortalece. Meus olhos verão o bem de Deus.",
+      "tags": ["positividade", "mente de cristo", "fé"]
+    },
+    {
+      "id": 239,
+      "titulo": "Cura do Medo de Errar",
+      "texto": "Deus, ajuda-me a entender que Tua graça me alcança mesmo nas minhas falhas. Que o medo de errar não me impeça de tentar e crescer em Ti.",
+      "tags": ["graça", "perfeccionismo", "aprendizado"]
+    },
+    {
+      "id": 240,
+      "titulo": "Selamento da Saúde Emocional",
+      "texto": "Pai, selo minha mente e minhas emoções com o sangue de Jesus. Declaro que sou livre, curado e restaurado para a Tua glória. Amém.",
+      "tags": ["selamento", "saúde emocional", "vitória"]
+    }
+  ]
+}

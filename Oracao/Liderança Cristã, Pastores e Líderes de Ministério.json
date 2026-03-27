@@ -1,0 +1,126 @@
+{
+  "lote": 11,
+  "tema_principal": "Liderança Cristã e Pastores",
+  "oracoes": [
+    {
+      "id": 201,
+      "titulo": "Renovo para o Pastor",
+      "texto": "Senhor, fortalece o Teu servo que cuida do rebanho. Renova suas forças físicas e espirituais, e que ele encontre descanso e refrigério em Tua presença.",
+      "tags": ["pastor", "renovo", "força"]
+    },
+    {
+      "id": 202,
+      "titulo": "Sabedoria para Aconselhar",
+      "texto": "Pai, dá aos líderes palavras de sabedoria e cura ao aconselharem as ovelhas. Que o Espírito Santo direcione cada resposta para restaurar vidas.",
+      "tags": ["aconselhamento", "sabedoria", "cuidado"]
+    },
+    {
+      "id": 203,
+      "titulo": "Proteção da Família Pastoral",
+      "texto": "Deus, guarda a casa do Teu servo. Blindamos o casamento e os filhos dos líderes contra todo ataque que tenta desestabilizar o ministério através do lar.",
+      "tags": ["família", "proteção", "líder"]
+    },
+    {
+      "id": 204,
+      "titulo": "Unção para a Pregação",
+      "texto": "Senhor, que a Palavra pregada no altar não seja apenas conhecimento humano, mas demonstração de poder e do Espírito para convicção dos ouvintes.",
+      "tags": ["altar", "unção", "pregação"]
+    },
+    {
+      "id": 205,
+      "titulo": "Integridade e Caráter",
+      "texto": "Pai, preserva a integridade de quem lidera. Que a vida privada do líder seja um reflexo fiel da sua vida pública, mantendo o testemunho ilibado.",
+      "tags": ["caráter", "integridade", "exemplo"]
+    },
+    {
+      "id": 206,
+      "titulo": "Pelo Ministério de Louvor",
+      "texto": "Senhor, abençoa os levitas. Que a adoração deles suba como incenso suave e que eles entendam que o louvor é para Ti, e não para o homem.",
+      "tags": ["louvor", "adoração", "serviço"]
+    },
+    {
+      "id": 207,
+      "titulo": "Visão Estratégica para a Igreja",
+      "texto": "Deus, dá ao corpo de anciãos e líderes uma visão clara do futuro. Que a igreja avance com estratégia e propósito, ganhando a cidade para Cristo.",
+      "tags": ["visão", "estratégia", "crescimento"]
+    },
+    {
+      "id": 208,
+      "titulo": "Humildade na Liderança",
+      "texto": "Pai, afasta de nossos líderes todo espírito de soberba ou autoritarismo. Que eles liderem com o coração de servo, lavando os pés das ovelhas.",
+      "tags": ["humildade", "servidão", "liderança"]
+    },
+    {
+      "id": 209,
+      "titulo": "Pelos Líderes de Crianças (EBD)",
+      "texto": "Senhor, abençoa quem ensina os pequenos. Dá criatividade e paciência para plantar a semente da Palavra no coração das crianças com amor.",
+      "tags": ["crianças", "ensino", "ebd"]
+    },
+    {
+      "id": 210,
+      "titulo": "Discernimento contra Lobos",
+      "texto": "Deus, dá aos pastores discernimento para identificar quem vem para somar e quem vem para dividir ou ferir o rebanho com falsas doutrinas.",
+      "tags": ["discernimento", "proteção", "doutrina"]
+    },
+    {
+      "id": 211,
+      "titulo": "Pelo Ministério de Intercessão",
+      "texto": "Pai, fortalece as colunas de oração da igreja. Que os intercessores não se cansem e que suas orações movam o céu em favor do ministério.",
+      "tags": ["intercessão", "oração", "sustento"]
+    },
+    {
+      "id": 212,
+      "titulo": "Libertação do Burnout Ministerial",
+      "texto": "Senhor, cura os líderes que estão exaustos e desanimados. Tira o peso da sobrecarga e lembra-os que o fardo é Teu e o jugo é leve.",
+      "tags": ["saúde mental", "líderes", "descanso"]
+    },
+    {
+      "id": 213,
+      "titulo": "Unidade entre o Ministério",
+      "texto": "Pai, que não haja ciúmes ou disputas de cargo entre os obreiros. Que a unidade do Espírito seja o selo que une todos no mesmo propósito.",
+      "tags": ["unidade", "obreiros", "paz"]
+    },
+    {
+      "id": 214,
+      "titulo": "Pelo Departamento Feminino",
+      "texto": "Senhor, abençoa as mulheres que lideram e servem. Que elas sejam como Déboras e Esteres, corajosas e sábias para edificar o Reino.",
+      "tags": ["mulheres", "liderança", "coragem"]
+    },
+    {
+      "id": 215,
+      "titulo": "Pelos Líderes de Jovens",
+      "texto": "Deus, dá aos líderes de jovens a linguagem certa para alcançar esta geração. Que eles sejam amigos, mentores e exemplos de santidade.",
+      "tags": ["jovens", "discipulado", "influência"]
+    },
+    {
+      "id": 216,
+      "titulo": "Sabedoria na Gestão Financeira da Igreja",
+      "texto": "Pai, que os recursos da igreja sejam usados com transparência e temor. Que o dinheiro sirva para a expansão do Reino e ajuda aos necessitados.",
+      "tags": ["finanças", "igreja", "mordomia"]
+    },
+    {
+      "id": 217,
+      "titulo": "Pela Consagração de Novos Obreiros",
+      "texto": "Senhor, levanta novos líderes com coração segundo o Teu. Que a consagração de mãos seja precedida por uma vida de oração e testemunho.",
+      "tags": ["obreiros", "chamado", "separação"]
+    },
+    {
+      "id": 218,
+      "titulo": "Proteção contra Críticas Destrutivas",
+      "texto": "Deus, blinda a mente dos líderes contra palavras que visam apenas destruir. Que eles ouçam a Tua voz acima de qualquer julgamento humano.",
+      "tags": ["proteção", "mente", "resiliência"]
+    },
+    {
+      "id": 219,
+      "titulo": "Amor pelas Ovelhas Difíceis",
+      "texto": "Pai, dá aos pastores um amor sobrenatural para lidar com as ovelhas feridas ou rebeldes, buscando sempre a restauração e o caminho do perdão.",
+      "tags": ["amor", "paciência", "cuidado"]
+    },
+    {
+      "id": 220,
+      "titulo": "Oração de Humildade e Gratidão do Líder",
+      "texto": "Senhor, obrigado por me confiares esta obra. Reconheço que nada sou sem Ti. Que eu diminua para que Tu cresças em cada detalhe deste ministério. Amém.",
+      "tags": ["entrega", "gratidão", "humildade"]
+    }
+  ]
+}

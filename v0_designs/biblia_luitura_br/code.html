@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-container-lowest": "#0a0e14",
+            "on-secondary": "#412d00",
+            "primary-container": "#142283",
+            "inverse-on-surface": "#2d3137",
+            "background": "#10141a",
+            "primary": "#bcc2ff",
+            "on-secondary-fixed-variant": "#5d4201",
+            "tertiary-fixed": "#e0e2ee",
+            "secondary-fixed": "#ffdea5",
+            "secondary-fixed-dim": "#e9c176",
+            "secondary": "#e9c176",
+            "primary-fixed": "#dfe0ff",
+            "on-surface": "#dfe2eb",
+            "surface-variant": "#31353c",
+            "on-primary": "#152383",
+            "primary-fixed-dim": "#bcc2ff",
+            "surface-bright": "#353940",
+            "surface-container-low": "#181c22",
+            "on-primary-fixed": "#000c62",
+            "outline": "#908f9d",
+            "on-primary-container": "#8390f2",
+            "on-background": "#dfe2eb",
+            "surface-dim": "#10141a",
+            "outline-variant": "#454652",
+            "on-secondary-fixed": "#261900",
+            "surface-tint": "#bcc2ff",
+            "surface-container-highest": "#31353c",
+            "error-container": "#93000a",
+            "surface-container-high": "#262a31",
+            "surface-container": "#1c2026",
+            "error": "#ffb4ab",
+            "tertiary-fixed-dim": "#c4c6d2",
+            "on-tertiary-fixed-variant": "#434750",
+            "on-primary-fixed-variant": "#303c9a",
+            "on-secondary-container": "#dab36a",
+            "inverse-surface": "#dfe2eb",
+            "secondary-container": "#604403",
+            "on-tertiary": "#2d3039",
+            "inverse-primary": "#4955b3",
+            "surface": "#10141a",
+            "on-tertiary-container": "#9597a2",
+            "tertiary": "#c4c6d2",
+            "on-error": "#690005",
+            "on-error-container": "#ffdad6",
+            "on-tertiary-fixed": "#181b24",
+            "tertiary-container": "#2c3039",
+            "on-surface-variant": "#c6c5d4"
+          },
+          fontFamily: {
+            "notoSerif": ["Noto Serif", "serif"],
+            "inter": ["Inter", "sans-serif"],
+            "headline": ["Noto Serif"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      background-color: #10141a;
+      color: #dfe2eb;
+      -webkit-font-smoothing: antialiased;
+    }
+    .scripture-gradient {
+      background: linear-gradient(to bottom, rgba(16, 20, 26, 0) 0%, rgba(16, 20, 26, 1) 100%);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-inter">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 border-none bg-gradient-to-b from-[#10141a] to-transparent shadow-none">
+<div class="flex items-center justify-between px-6 h-16 bg-[#10141a]/80 backdrop-blur-xl">
+<div class="flex items-center gap-4">
+<button class="text-[#c6c5d4] hover:text-[#e9c176] transition-colors duration-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div class="flex-1 flex justify-center">
+<h1 class="font-notoSerif tracking-tight text-[#bcc2ff] font-notoSerif text-xl italic text-[#e9c176]">Escrituras Sagradas</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#c6c5d4] hover:text-[#e9c176] transition-colors duration-300">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 min-h-screen px-6 md:px-0 max-w-2xl mx-auto">
+<!-- Reader Controls -->
+<div class="flex items-center justify-between mb-12">
+<div class="flex flex-col">
+<span class="font-inter text-[10px] uppercase tracking-[0.2em] text-on-surface-variant mb-1">Antigo Testamento</span>
+<h2 class="font-notoSerif text-3xl font-bold text-secondary tracking-tight">Salmo 23</h2>
+</div>
+<div class="flex gap-2">
+<button class="p-3 rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors duration-300">
+<span class="material-symbols-outlined text-[20px]">format_size</span>
+</button>
+<button class="p-3 rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors duration-300">
+<span class="material-symbols-outlined text-[20px]">palette</span>
+</button>
+</div>
+</div>
+<!-- Scripture Canvas -->
+<article class="space-y-8">
+<div class="relative group">
+<div class="flex gap-6">
+<span class="font-inter text-xs text-outline-variant mt-2 shrink-0 w-4">1</span>
+<p class="font-notoSerif text-xl leading-relaxed tracking-[0.01em] text-on-surface">
+            O <span class="text-secondary font-bold">Senhor</span> é o meu pastor, nada me faltará.
+          </p>
+</div>
+</div>
+<div class="relative group">
+<div class="flex gap-6">
+<span class="font-inter text-xs text-outline-variant mt-2 shrink-0 w-4">2</span>
+<p class="font-notoSerif text-xl leading-relaxed tracking-[0.01em] text-on-surface">
+            Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas.
+          </p>
+</div>
+</div>
+<div class="relative group">
+<div class="flex gap-6">
+<span class="font-inter text-xs text-outline-variant mt-2 shrink-0 w-4">3</span>
+<p class="font-notoSerif text-xl leading-relaxed tracking-[0.01em] text-on-surface">
+            Refrigera a minha alma; guia-me pelas veredas da justiça, por amor do seu nome.
+          </p>
+</div>
+</div>
+<!-- Highlighted Section -->
+<div class="relative group py-4 px-6 -mx-6 rounded-xl bg-surface-container-low">
+<div class="flex gap-6">
+<span class="font-inter text-xs text-secondary mt-2 shrink-0 w-4">4</span>
+<p class="font-notoSerif text-xl leading-relaxed tracking-[0.01em] text-on-surface italic">
+            Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo; a tua vara e o teu cajado me consolam.
+          </p>
+</div>
+</div>
+<div class="relative group">
+<div class="flex gap-6">
+<span class="font-inter text-xs text-outline-variant mt-2 shrink-0 w-4">5</span>
+<p class="font-notoSerif text-xl leading-relaxed tracking-[0.01em] text-on-surface">
+            Preparas uma mesa perante mim na presença dos meus inimigos, unges a minha cabeça com óleo, o meu cálice transborda.
+          </p>
+</div>
+</div>
+<div class="relative group">
+<div class="flex gap-6">
+<span class="font-inter text-xs text-outline-variant mt-2 shrink-0 w-4">6</span>
+<p class="font-notoSerif text-xl leading-relaxed tracking-[0.01em] text-on-surface">
+            Certamente que a bondade e a misericórdia me seguirão todos os dias da minha vida; e habitarei na casa do <span class="text-secondary font-bold">Senhor</span> por longos dias.
+          </p>
+</div>
+</div>
+</article>
+<!-- Chapter Navigation -->
+<nav class="mt-20 flex justify-between items-center py-10 border-t border-outline-variant/10">
+<button class="flex flex-col items-start group">
+<span class="font-inter text-[10px] uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Anterior</span>
+<span class="font-notoSerif text-lg text-on-surface group-hover:text-primary transition-colors">Salmo 22</span>
+</button>
+<div class="h-10 w-[1px] bg-outline-variant/20"></div>
+<button class="flex flex-col items-end group text-right">
+<span class="font-inter text-[10px] uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Próximo</span>
+<span class="font-notoSerif text-lg text-on-surface group-hover:text-primary transition-colors">Salmo 24</span>
+</button>
+</nav>
+</main>
+<!-- BottomNavBar -->
+<footer class="fixed bottom-0 w-full rounded-t-[24px] z-50 bg-[#1c2026]/80 backdrop-blur-20 no-border shadow-[0_-4px_20px_rgba(0,0,0,0.4)]">
+<div class="flex justify-around items-center h-20 pb-safe px-4">
+<div class="flex flex-col items-center justify-center text-[#c6c5d4] opacity-70 hover:opacity-100 transition-opacity duration-300 cursor-pointer">
+<span class="material-symbols-outlined">home</span>
+<span class="font-inter text-[10px] uppercase tracking-widest mt-1">Início</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#c6c5d4] opacity-70 hover:opacity-100 transition-opacity duration-300 cursor-pointer">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-inter text-[10px] uppercase tracking-widest mt-1">Biblioteca</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#e9c176] scale-110 transition-transform cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-inter text-[10px] uppercase tracking-widest mt-1">Ler</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#c6c5d4] opacity-70 hover:opacity-100 transition-opacity duration-300 cursor-pointer">
+<span class="material-symbols-outlined">import_contacts</span>
+<span class="font-inter text-[10px] uppercase tracking-widest mt-1">Notas</span>
+</div>
+</div>
+</footer>
+</body></html>

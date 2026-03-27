@@ -1,0 +1,126 @@
+{
+  "lote": 19,
+  "tema_principal": "Proteção no Trânsito e Viagens",
+  "oracoes": [
+    {
+      "id": 361,
+      "titulo": "Oração do Motorista",
+      "texto": "Senhor, coloco minhas mãos no volante, mas peço que Tu dês a direção. Dá-me prudência, paciência e reflexos rápidos. Que eu chegue ao meu destino em paz e sem incidentes.",
+      "tags": ["motorista", "prudência", "trânsito"]
+    },
+    {
+      "id": 362,
+      "titulo": "Blindagem contra Acidentes",
+      "texto": "Pai, estendo o Teu manto de proteção sobre este veículo. Repreendo toda falha mecânica, erro humano ou imprudência de terceiros que possa causar dano. Sou guardado por Ti.",
+      "tags": ["proteção", "veículo", "segurança"]
+    },
+    {
+      "id": 363,
+      "titulo": "Anjos na Retaguarda e Vanguarda",
+      "texto": "Deus, envia Teus anjos para que cerquem este carro (ou ônibus/trem/avião). Que eles limpem o caminho de emboscadas, assaltos e colisões no trajeto.",
+      "tags": ["anjos", "viagem", "livramento"]
+    },
+    {
+      "id": 364,
+      "titulo": "Proteção para Viagens Longas",
+      "texto": "Senhor, abençoa esta jornada. Que o cansaço não me vença e que a Tua presença seja minha companhia constante em cada quilômetro percorrido.",
+      "tags": ["estrada", "viagem longa", "vigor"]
+    },
+    {
+      "id": 365,
+      "titulo": "Pelo Transporte Público",
+      "texto": "Pai, guardo minha vida e a de todos os passageiros neste transporte. Que o condutor seja guiado por Ti e que cheguemos todos bem aos nossos lares.",
+      "tags": ["ônibus", "metrô", "segurança"]
+    },
+    {
+      "id": 366,
+      "titulo": "Livramento de 'Setas' no Trânsito",
+      "texto": "Senhor, livra-me da fúria e da impaciência de outros motoristas. Que eu não absorva o estresse das ruas e mantenha meu coração em paz, mesmo em engarrafamentos.",
+      "tags": ["paz", "estresse", "trânsito"]
+    },
+    {
+      "id": 367,
+      "titulo": "Proteção para Motociclistas",
+      "texto": "Deus, sê o escudo daqueles que andam sobre duas rodas. Livra-os de quedas, de pontos cegos e da invisibilidade no trânsito. Guarda a integridade física deles.",
+      "tags": ["moto", "motociclista", "guarda"]
+    },
+    {
+      "id": 368,
+      "titulo": "Oração antes de Decolar",
+      "texto": "Pai, entrego este voo em Tuas mãos. Que a aeronave esteja em perfeitas condições e que o céu esteja limpo. Confio no Teu controle sobre todas as coisas.",
+      "tags": ["avião", "voo", "confiança"]
+    },
+    {
+      "id": 369,
+      "titulo": "Pela Revisão do Veículo",
+      "texto": "Senhor, dá sabedoria ao mecânico que cuida do meu carro. Que qualquer problema oculto seja revelado e consertado para garantir a segurança da minha família.",
+      "tags": ["manutenção", "mecânica", "prevenção"]
+    },
+    {
+      "id": 370,
+      "titulo": "Livramento de Assaltos e Sequestros",
+      "texto": "Em nome de Jesus, eu declaro que meu trajeto é invisível aos olhos dos mal-intencionados. Nenhuma arma ou plano maligno terá sucesso contra minha vida nas ruas.",
+      "tags": ["libertação", "segurança", "violência"]
+    },
+    {
+      "id": 371,
+      "titulo": "Proteção para Pedestres",
+      "texto": "Deus, guarda meus passos ao atravessar as ruas. Livra-me de motoristas distraídos e de qualquer perigo nas calçadas. Meus pés estão seguros em Ti.",
+      "tags": ["pedestre", "caminhada", "proteção"]
+    },
+    {
+      "id": 372,
+      "titulo": "Bênção sobre a Carteira de Habilitação",
+      "texto": "Senhor, que meu documento de dirigir seja usado com responsabilidade. Ajuda-me a respeitar as leis e a ser um exemplo de cidadania e amor ao próximo no trânsito.",
+      "tags": ["cnh", "leis", "exemplo"]
+    },
+    {
+      "id": 373,
+      "titulo": "Oração em Dias de Chuva",
+      "texto": "Pai, com a pista molhada, peço redobrada atenção e proteção. Que os freios funcionem, a visibilidade seja preservada e o perigo de aquaplanagem seja anulado.",
+      "tags": ["chuva", "pista", "cuidado"]
+    },
+    {
+      "id": 374,
+      "titulo": "Pelo Repouso em Viagens Noturnas",
+      "texto": "Senhor, se eu precisar dirigir à noite, mantém meus olhos alertas. Se eu for passageiro, dá-me um sono tranquilo enquanto Tu cuidas do caminho.",
+      "tags": ["noite", "viagem", "alerta"]
+    },
+    {
+      "id": 375,
+      "titulo": "Gratidão por Chegar em Casa",
+      "texto": "Obrigado, Deus, pelo livramento de hoje. Vi tantos perigos, mas Tua mão me sustentou. Entro em meu lar agradecido pela Tua fidelidade.",
+      "tags": ["gratidão", "retorno", "lar"]
+    },
+    {
+      "id": 376,
+      "titulo": "Proteção para Ciclistas",
+      "texto": "Senhor, guarda quem utiliza a bicicleta como transporte ou lazer. Que haja respeito mútuo nas vias e que o ciclista chegue ao seu destino com saúde.",
+      "tags": ["bike", "ciclista", "estrada"]
+    },
+    {
+      "id": 377,
+      "titulo": "Oração para Viagem a Trabalho",
+      "texto": "Pai, que esta viagem profissional seja produtiva. Que eu vá com a Tua benção e volte com boas notícias e resultados positivos para minha carreira.",
+      "tags": ["trabalho", "carreira", "viagem"]
+    },
+    {
+      "id": 378,
+      "titulo": "Livramento de Embriaguez Alheia",
+      "texto": "Deus, afasta do meu caminho motoristas alcoolizados ou sob efeito de substâncias. Que a imprudência deles não atinja a mim nem a minha família.",
+      "tags": ["livramento", "prudência", "segurança"]
+    },
+    {
+      "id": 379,
+      "titulo": "Pela Paz nas Estradas Nacionais",
+      "texto": "Senhor, clamamos pelas rodovias do nosso país. Que o número de acidentes caia drasticamente e que a vida seja valorizada acima da pressa.",
+      "tags": ["brasil", "rodovias", "paz"]
+    },
+    {
+      "id": 380,
+      "titulo": "Selo de Proteção na Saída",
+      "texto": "O Senhor guardará a tua saída e a tua entrada, desde agora e para sempre. Amém.",
+      "tags": ["salmos", "bênção", "finalização"]
+    }
+  ]
+}

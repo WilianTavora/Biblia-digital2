@@ -1,0 +1,164 @@
+{
+  "devocionais": [
+    {
+      "id": 1,
+      "titulo": "A Paz Real",
+      "referencia": "Filipenses 4:7",
+      "texto": "A paz de Deus excede o entendimento humano e guarda o coração.",
+      "aplicacao": "Respire fundo e entregue sua maior preocupação a Deus agora.",
+      "oracao": "Senhor, guarda minha mente em Ti. Amém."
+    },
+    {
+      "id": 2,
+      "titulo": "Força na Fraqueza",
+      "referencia": "2 Coríntios 12:9",
+      "texto": "A graça de Deus é o que basta quando nos sentimos fracos.",
+      "aplicacao": "Não tente ser forte sozinho; admita sua carência de Deus hoje.",
+      "oracao": "Pai, que o Teu poder se aperfeiçoe em mim. Amém."
+    },
+    {
+      "id": 3,
+      "titulo": "Luz no Caminho",
+      "referencia": "Salmos 119:105",
+      "texto": "A Palavra é lâmpada para os pés e luz para o caminho.",
+      "aplicacao": "Leia um capítulo da Bíblia antes de tomar uma decisão hoje.",
+      "oracao": "Guia meus passos conforme a Tua verdade. Amém."
+    },
+    {
+      "id": 4,
+      "titulo": "Descanso Verdadeiro",
+      "referencia": "Mateus 11:28",
+      "texto": "Jesus convida todos os cansados a encontrarem alívio n'Ele.",
+      "aplicacao": "Separe 10 minutos de silêncio para apenas estar na presença de Deus.",
+      "oracao": "Jesus, eu deponho meu fardo aos Teus pés. Amém."
+    },
+    {
+      "id": 5,
+      "titulo": "Identidade em Cristo",
+      "referencia": "Gálatas 2:20",
+      "texto": "Já não sou eu quem vive, mas Cristo vive em mim.",
+      "aplicacao": "Lembre-se: seu valor vem de quem você é em Deus, não do que faz.",
+      "oracao": "Senhor, que a Tua vida brilhe através de mim. Amém."
+    },
+    {
+      "id": 6,
+      "titulo": "O Cuidado de Deus",
+      "referencia": "1 Pedro 5:7",
+      "texto": "Lance sobre Ele toda a sua ansiedade, pois Ele tem cuidado de você.",
+      "aplicacao": "Identifique um medo e declare que Deus está no controle dele.",
+      "oracao": "Obrigado, Pai, por cuidar de cada detalhe da minha vida. Amém."
+    },
+    {
+      "id": 7,
+      "titulo": "Renovação Diária",
+      "referencia": "Lamentações 3:22-23",
+      "texto": "As misericórdias do Senhor se renovam a cada manhã.",
+      "aplicacao": "Esqueça os erros de ontem; hoje é uma nova chance de recomeçar.",
+      "oracao": "Obrigado por Tua fidelidade que nunca falha. Amém."
+    },
+    {
+      "id": 8,
+      "titulo": "Coragem na Tribulação",
+      "referencia": "João 16:33",
+      "texto": "No mundo tereis aflições, mas tende bom ânimo; eu venci o mundo.",
+      "aplicacao": "Enfrente o desafio de hoje com a certeza da vitória de Cristo.",
+      "oracao": "Dá-me ânimo e coragem para vencer este dia. Amém."
+    },
+    {
+      "id": 9,
+      "titulo": "Sabedoria do Alto",
+      "referencia": "Tiago 1:5",
+      "texto": "Se alguém tem falta de sabedoria, peça a Deus, que a todos dá livremente.",
+      "aplicacao": "Peça discernimento antes de responder a um e-mail ou conversa difícil.",
+      "oracao": "Senhor, dá-me a Tua sabedoria para decidir corretamente. Amém."
+    },
+    {
+      "id": 10,
+      "titulo": "O Poder do Perdão",
+      "referencia": "Colossenses 3:13",
+      "texto": "Suportem-se uns aos outros e perdoem as queixas que tiverem.",
+      "aplicacao": "Libere perdão mentalmente para alguém que te chateou recentemente.",
+      "oracao": "Pai, ajuda-me a perdoer assim como fui perdoado. Amém."
+    },
+    {
+      "id": 11,
+      "titulo": "Fruto do Espírito",
+      "referencia": "Gálatas 5:22-23",
+      "texto": "O fruto do Espírito é amor, alegria, paz, paciência e bondade.",
+      "aplicacao": "Escolha uma dessas características para praticar intencionalmente hoje.",
+      "oracao": "Espírito Santo, gera em mim o Teu fruto. Amém."
+    },
+    {
+      "id": 12,
+      "titulo": "Esperança Viva",
+      "referencia": "Romanos 15:13",
+      "texto": "Que o Deus da esperança os encha de toda alegria e paz.",
+      "aplicacao": "Compartilhe uma palavra de esperança com alguém que está triste.",
+      "oracao": "Enche meu coração de esperança e alegria hoje. Amém."
+    },
+    {
+      "id": 13,
+      "titulo": "O Bom Pastor",
+      "referencia": "Salmos 23:1",
+      "texto": "O Senhor é o meu pastor; nada me faltará.",
+      "aplicacao": "Confie que Deus suprirá suas necessidades emocionais e físicas hoje.",
+      "oracao": "Obrigado por seres meu guia e provedor. Amém."
+    },
+    {
+      "id": 14,
+      "titulo": "Firmeza na Rocha",
+      "referencia": "Mateus 7:24",
+      "texto": "Quem ouve as palavras de Jesus e as pratica é como quem constrói na rocha.",
+      "aplicacao": "Pratique um ensinamento bíblico que você já conhece, mas ignora.",
+      "oracao": "Ajuda-me a ser praticante da Tua palavra, e não apenas ouvinte. Amém."
+    },
+    {
+      "id": 15,
+      "titulo": "Propósito Eterno",
+      "referencia": "Efésios 2:10",
+      "texto": "Somos feitura d'Ele, criados para as boas obras.",
+      "aplicacao": "Enxergue seu trabalho ou estudo como uma oportunidade de servir a Deus.",
+      "oracao": "Usa-me para realizar a Tua vontade na terra. Amém."
+    },
+    {
+      "id": 16,
+      "titulo": "Amor Incondicional",
+      "referencia": "Romanos 8:38-39",
+      "texto": "Nada pode nos separar do amor de Deus que está em Cristo.",
+      "aplicacao": "Descanse no amor de Deus, independentemente do seu desempenho.",
+      "oracao": "Obrigado por me amares sem medidas. Amém."
+    },
+    {
+      "id": 17,
+      "titulo": "Coração Grato",
+      "referencia": "1 Tessalonicenses 5:18",
+      "texto": "Em tudo dai graças, porque esta é a vontade de Deus.",
+      "aplicacao": "Liste três coisas simples pelas quais você é grato hoje.",
+      "oracao": "Senhor, ensina-me a ter um coração agradecido em tudo. Amém."
+    },
+    {
+      "id": 18,
+      "titulo": "Vigilância e Oração",
+      "referencia": "Marcos 14:38",
+      "texto": "Vigiai e orai, para que não entreis em tentação.",
+      "aplicacao": "Esteja atento aos seus pensamentos e mude o foco quando necessário.",
+      "oracao": "Ajuda-me a estar vigilante e dependente de Ti. Amém."
+    },
+    {
+      "id": 19,
+      "titulo": "O Poder da Língua",
+      "referencia": "Provérbios 15:1",
+      "texto": "A resposta branda desvia o furor, mas a palavra dura suscita a ira.",
+      "aplicacao": "Escolha responder com doçura mesmo se for provocado.",
+      "oracao": "Põe uma guarda em meus lábios, Senhor. Amém."
+    },
+    {
+      "id": 20,
+      "titulo": "Andar com Deus",
+      "referencia": "Miquéias 6:8",
+      "texto": "O que o Senhor pede é que pratique a justiça e ande humildemente com Ele.",
+      "aplicacao": "Busque a simplicidade e a justiça em suas ações de hoje.",
+      "oracao": "Ensina-me a andar humildemente ao Teu lado. Amém."
+    }
+  ]
+}

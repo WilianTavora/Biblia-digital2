@@ -1,0 +1,126 @@
+{
+  "lote": 15,
+  "tema_principal": "Crianças, Adolescentes e Juventude",
+  "oracoes": [
+    {
+      "id": 281,
+      "titulo": "Proteção para a Infância",
+      "texto": "Senhor, guarda a inocência de nossas crianças. Que elas cresçam em um ambiente de amor e segurança, protegidas de toda maldade, abuso ou influência negativa deste mundo.",
+      "tags": ["crianças", "proteção", "inocência"]
+    },
+    {
+      "id": 282,
+      "titulo": "Sabedoria nos Estudos para Jovens",
+      "texto": "Pai, dá aos nossos jovens inteligência e foco. Que eles se destaquem em seus estudos e usem o conhecimento para glorificar o Teu nome e servir ao próximo.",
+      "tags": ["estudos", "jovens", "inteligência"]
+    },
+    {
+      "id": 283,
+      "titulo": "Identidade Firmada em Cristo",
+      "texto": "Deus, ajuda cada adolescente a entender quem ele é em Ti. Que a pressão do mundo não molde seu caráter, mas que sua identidade seja firmada no Teu amor e na Tua Palavra.",
+      "tags": ["identidade", "adolescentes", "caráter"]
+    },
+    {
+      "id": 284,
+      "titulo": "Livramento de Más Amizades",
+      "texto": "Senhor, afasta nossos jovens de companhias que os levam para caminhos de perdição. Coloca amigos sábios e tementes a Ti ao lado deles para os fortalecer.",
+      "tags": ["amizades", "proteção", "influência"]
+    },
+    {
+      "id": 285,
+      "titulo": "Oração pelo Primeiro Emprego",
+      "texto": "Pai, abre as portas do mercado de trabalho para os jovens que buscam a primeira oportunidade. Dá-lhes favor diante dos contratantes e disposição para aprender.",
+      "tags": ["trabalho", "jovens", "oportunidade"]
+    },
+    {
+      "id": 286,
+      "titulo": "Cura de Complexos e Inseguranças",
+      "texto": "Espírito Santo, cura a alma dos adolescentes que sofrem com bullying ou baixa autoestima. Que eles se vejam como Teus filhos amados e preciosos.",
+      "tags": ["cura interior", "autoestima", "adolescência"]
+    },
+    {
+      "id": 287,
+      "titulo": "Pureza e Santidade Sexual",
+      "texto": "Senhor, ajuda os jovens a guardarem seus corpos como templos do Espírito Santo. Dá-lhes força para resistir às tentações e viverem uma vida de pureza.",
+      "tags": ["santidade", "pureza", "juventude"]
+    },
+    {
+      "id": 288,
+      "titulo": "Pelo Chamado Ministerial Jovem",
+      "texto": "Deus, desperta os dons e talentos nos jovens da Tua igreja. Que eles tenham paixão pelo Teu Reino e se levantem como uma geração que faz a diferença.",
+      "tags": ["chamado", "ministério", "avivamento"]
+    },
+    {
+      "id": 289,
+      "titulo": "Proteção nas Redes Sociais",
+      "texto": "Pai, guarda a mente de nossos filhos no mundo digital. Que eles saibam filtrar o que veem e que a internet seja ferramenta de bem, não de armadilha.",
+      "tags": ["internet", "proteção", "mente"]
+    },
+    {
+      "id": 290,
+      "titulo": "Oração pela Saúde das Crianças",
+      "texto": "Senhor Jesus, Tu que recebeste os pequeninos, abençoa a saúde de cada criança. Fortalece o sistema imunológico delas e cura qualquer enfermidade agora.",
+      "tags": ["saúde", "crianças", "cura"]
+    },
+    {
+      "id": 291,
+      "titulo": "Paz e Obediência no Lar",
+      "texto": "Pai, traz harmonia entre pais e filhos. Que haja espírito de obediência e respeito mútuo, e que o diálogo prevaleça sobre qualquer rebeldia ou briga.",
+      "tags": ["família", "obediência", "harmonia"]
+    },
+    {
+      "id": 292,
+      "titulo": "Direção Vocacional",
+      "texto": "Espírito Santo, guia os estudantes na escolha de suas profissões. Mostra o caminho onde eles poderão ser mais úteis e realizados segundo o Teu propósito.",
+      "tags": ["carreira", "vocação", "direção"]
+    },
+    {
+      "id": 293,
+      "titulo": "Livramento de Vícios e Drogas",
+      "texto": "Senhor, blinda nossa juventude contra o mundo das drogas e vícios. Que o prazer da Tua presença seja maior que qualquer oferta ilusória de felicidade.",
+      "tags": ["libertação", "proteção", "vícios"]
+    },
+    {
+      "id": 294,
+      "titulo": "Oração pelos Professores e Educadores",
+      "texto": "Deus, abençoa quem ensina nossas crianças. Dá sabedoria, paciência e autoridade aos professores para que transmitam valores corretos e conhecimento.",
+      "tags": ["educação", "professores", "escola"]
+    },
+    {
+      "id": 295,
+      "titulo": "Coragem para Testemunhar",
+      "texto": "Pai, dá ousadia aos jovens cristãos em suas escolas e faculdades. Que eles não tenham medo de dizer que Te servem e que brilhem a Tua luz na escuridão.",
+      "tags": ["testemunho", "evangelismo", "ousadia"]
+    },
+    {
+      "id": 296,
+      "titulo": "Pelo Futuro Cônjuge",
+      "texto": "Senhor, desde já prepara o futuro de nossos jovens no amor. Que eles encontrem parceiros que também Te amem, para que formem famílias benditas.",
+      "tags": ["relacionamento", "casamento", "futuro"]
+    },
+    {
+      "id": 297,
+      "titulo": "Sono Tranquilo para os Pequenos",
+      "texto": "Anjos do Senhor, acampem ao redor do berço e da cama de nossas crianças. Que o sono delas seja profundo, sem medos ou pesadelos noturnos.",
+      "tags": ["noite", "sono", "crianças"]
+    },
+    {
+      "id": 298,
+      "titulo": "Contra o Espírito de Depressão Jovem",
+      "texto": "Em nome de Jesus, repreendo toda tristeza profunda e automutilação na juventude. Declaramos vida, esperança e alegria transbordante no Espírito.",
+      "tags": ["saúde mental", "libertação", "alegria"]
+    },
+    {
+      "id": 299,
+      "titulo": "Gratidão pela Nova Geração",
+      "texto": "Obrigado, Senhor, pela semente do futuro. Cremos que esta geração será a mais temente a Ti e que colheremos frutos de justiça através deles.",
+      "tags": ["gratidão", "profético", "esperança"]
+    },
+    {
+      "id": 300,
+      "titulo": "Consagração Total da Juventude",
+      "texto": "Pai, entregamos nossos filhos e jovens em Tuas mãos. Que eles nunca se desviem do caminho e que Te sirvam todos os dias de suas vidas. Amém.",
+      "tags": ["entrega", "consagração", "finalização"]
+    }
+  ]
+}

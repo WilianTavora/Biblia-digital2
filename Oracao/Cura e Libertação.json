@@ -1,0 +1,127 @@
+{
+  "lote": 1,
+  "tema_principal": "Cura e Libertação",
+  "oracoes": [
+    {
+      "id": 1,
+      "titulo": "Clamor pela Cura Física",
+      "texto": "Senhor Jeová Rafá, Tu és o Deus que cura. Estendo minhas mãos para o Teu trono e peço que passes Teu bálsamo restaurador sobre cada célula do meu corpo. Que toda enfermidade saia em nome de Jesus.",
+      "tags": ["cura", "saúde", "milagre"]
+    },
+    {
+      "id": 2,
+      "titulo": "Quebra de Correntes Espirituais",
+      "texto": "Pai, em nome de Jesus, eu repreendo toda obra das trevas que tenta amarrar minha vida. Declaro que as correntes caem por terra agora, pois onde o Espírito do Senhor está, há liberdade.",
+      "tags": ["libertação", "autoridade", "quebra de laços"]
+    },
+    {
+      "id": 3,
+      "titulo": "Libertação da Ansiedade",
+      "texto": "Espírito Santo, inunda meu ser com Tua paz que excede todo entendimento. Retira toda angústia e ansiedade do meu peito. Eu descanso na Tua promessa de que cuidas de mim.",
+      "tags": ["paz", "ansiedade", "descanso"]
+    },
+    {
+      "id": 4,
+      "titulo": "Cura das Emoções Feridas",
+      "texto": "Senhor, cura as feridas do meu passado e as marcas no meu coração. Remove todo trauma e ressentimento. Faz de mim uma nova criatura, curada e pronta para amar.",
+      "tags": ["cura interior", "emoções", "perdão"]
+    },
+    {
+      "id": 5,
+      "titulo": "Proteção contra Inveja e Mal",
+      "texto": "Deus, levanta um muro de fogo ao meu redor. Que nenhuma arma forjada contra mim prospere. Todo dardo inflamado do inimigo é neutralizado pelo sangue do Cordeiro.",
+      "tags": ["proteção", "combate espiritual", "vitória"]
+    },
+    {
+      "id": 6,
+      "titulo": "Oração de Renúncia",
+      "texto": "Eu renuncio, em nome de Jesus, a todo pecado e prática que me afasta da Tua presença. Escolho o caminho da luz e declaro que o pecado não tem mais domínio sobre mim.",
+      "tags": ["renúncia", "santidade", "libertação"]
+    },
+    {
+      "id": 7,
+      "titulo": "Restauração da Mente",
+      "texto": "Pai, renova minha mente com a Tua Palavra. Expulsa pensamentos de morte, medo ou fracasso. Declaro que tenho a mente de Cristo e foco no que é puro e verdadeiro.",
+      "tags": ["mente", "foco", "pensamentos"]
+    },
+    {
+      "id": 8,
+      "titulo": "Cura de Enfermidades Hereditárias",
+      "texto": "Senhor, corto agora toda maldição hereditária de doença que tenta se repetir na minha linhagem. Pelo sangue de Jesus, minha genética é purificada e minha herança é de saúde.",
+      "tags": ["hereditariedade", "quebra de maldição", "família"]
+    },
+    {
+      "id": 9,
+      "titulo": "Libertação de Vícios",
+      "texto": "Espírito Santo, dá-me força para vencer toda dependência química ou emocional. Declaro que sou livre, pois o Filho de Deus me libertou verdadeiramente.",
+      "tags": ["vícios", "libertação", "superação"]
+    },
+    {
+      "id": 10,
+      "titulo": "Oração pela Saúde da Família",
+      "texto": "Visita, Senhor, cada quarto da minha casa. Afasta toda virose, bactéria ou mal que tente se instalar. Que a Tua saúde divina repouse sobre meus filhos e cônjuge.",
+      "tags": ["família", "saúde", "lar"]
+    },
+    {
+      "id": 11,
+      "titulo": "Fortalecimento contra o Desânimo",
+      "texto": "Senhor, quando minhas forças fraquejarem, sê Tu o meu vigor. Levanta meu rosto e me faz caminhar sobre as águas. O desânimo não encontrará morada em mim.",
+      "tags": ["força", "ânimo", "fé"]
+    },
+    {
+      "id": 12,
+      "titulo": "Blindagem Espiritual no Trabalho",
+      "texto": "Pai, blinda meu ambiente de trabalho. Que toda cilada, fofoca ou perseguição seja dissipada pela Tua luz. Trabalho com alegria e debaixo da Tua proteção.",
+      "tags": ["trabalho", "proteção", "vitória"]
+    },
+    {
+      "id": 13,
+      "titulo": "Cura do Sistema Imunológico",
+      "texto": "Deus, fortalece minhas defesas naturais. Que meu corpo reaja com poder contra qualquer invasor. Declaro vida e vitalidade em todos os meus órgãos.",
+      "tags": ["imunidade", "cura física", "vida"]
+    },
+    {
+      "id": 14,
+      "titulo": "Libertação de Pesadelos",
+      "texto": "Senhor, consagro meu sono a Ti. Afasta todo espírito opressor que rouba meu descanso. Que meus sonhos sejam edificantes e minha noite seja de paz profunda.",
+      "tags": ["sono", "pesadelos", "paz"]
+    },
+    {
+      "id": 15,
+      "titulo": "Quebra de Palavras Malditas",
+      "texto": "Eu cancelo toda palavra de maldição lançada contra meu destino. Nenhuma sentença humana prevalece sobre a promessa que Deus escreveu para mim.",
+      "tags": ["profético", "libertação", "destino"]
+    },
+    {
+      "id": 16,
+      "titulo": "Cura de Dores Crônicas",
+      "texto": "Jesus, Tu levaste sobre Si nossas dores e enfermidades. Reclamo essa cura agora para esta dor que me aflige. Seja dissipada pelo poder do Teu nome.",
+      "tags": ["alívio", "dor", "milagre"]
+    },
+    {
+      "id": 17,
+      "titulo": "Libertação da Depressão",
+      "texto": "Sai, espírito de angústia e trevas. Eu recebo o óleo da alegria em vez de cinzas. A luz de Deus brilha em meu interior e expulsa toda escuridão.",
+      "tags": ["alegria", "esperança", "depressão"]
+    },
+    {
+      "id": 18,
+      "titulo": "Oração de Autoridade",
+      "texto": "Pelo poder investido em mim como filho(a) de Deus, eu ordeno que todo mal recue. Minha casa é território do Senhor e aqui o inimigo não tem lugar.",
+      "tags": ["autoridade", "guerra espiritual", "fé"]
+    },
+    {
+      "id": 19,
+      "titulo": "Cura da Visão Espiritual",
+      "texto": "Senhor, abre meus olhos para que eu veja as maravilhas da Tua lei. Cura minha cegueira espiritual para que eu discirna o bem do mal e ande no Teu caminho.",
+      "tags": ["discernimento", "visão", "espiritualidade"]
+    },
+    {
+      "id": 20,
+      "titulo": "Libertação de Medos Irracionais",
+      "texto": "O perfeito amor lança fora todo medo. Senhor, inunda-me com Teu amor para que eu não tema más notícias, pois meu coração está firme no Senhor.",
+      "tags": ["medo", "coragem", "confiança"]
+    }
+  ]
+}
+

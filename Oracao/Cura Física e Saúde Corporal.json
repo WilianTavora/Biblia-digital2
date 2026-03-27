@@ -1,0 +1,126 @@
+{
+  "lote": 16,
+  "tema_principal": "Cura Física e Saúde Corporal",
+  "oracoes": [
+    {
+      "id": 301,
+      "titulo": "Clamor pelo Sistema Imunológico",
+      "texto": "Senhor, fortalece as defesas do meu organismo. Que meus glóbulos brancos e todo o meu sistema de defesa combatam com eficácia qualquer vírus, bactéria ou invasor. Declaro saúde em minhas veias.",
+      "tags": ["imunidade", "saúde", "proteção"]
+    },
+    {
+      "id": 302,
+      "titulo": "Cura de Enfermidades Crônicas",
+      "texto": "Pai, Tu és o Deus do impossível. Coloco essa doença que me acompanha há anos diante do Teu altar. Pelas feridas de Jesus, eu clamo pela minha restauração completa agora.",
+      "tags": ["cura", "milagre", "persistência"]
+    },
+    {
+      "id": 303,
+      "titulo": "Oração pela Saúde do Coração",
+      "texto": "Deus, abençoa meu sistema cardiovascular. Regula minha pressão arterial e limpa minhas artérias. Que meu coração bata no ritmo da Tua paz e da Tua vida.",
+      "tags": ["coração", "pressão", "vida"]
+    },
+    {
+      "id": 304,
+      "titulo": "Restauração da Visão e Audição",
+      "texto": "Senhor, toca em meus olhos e em meus ouvidos. Que eu veja as Tuas maravilhas e ouça a Tua voz com clareza. Cura toda deficiência ou desgaste nesses sentidos.",
+      "tags": ["visão", "audição", "sentidos"]
+    },
+    {
+      "id": 305,
+      "titulo": "Alívio de Dores na Coluna e Articulações",
+      "texto": "Pai, coloco minhas juntas e minha coluna em Tuas mãos. Retira toda inflamação, hérnia ou desgaste. Dá-me agilidade e um corpo sem dores para Te servir.",
+      "tags": ["coluna", "articulações", "alívio"]
+    },
+    {
+      "id": 306,
+      "titulo": "Cura do Sistema Digestivo",
+      "texto": "Deus, abençoa meu estômago e intestinos. Que meu corpo absorva o que é bom e elimine o que faz mal. Cura toda úlcera, gastrite ou refluxo em nome de Jesus.",
+      "tags": ["digestão", "estômago", "saúde"]
+    },
+    {
+      "id": 307,
+      "titulo": "Oração contra Células Cancerígenas",
+      "texto": "Senhor, eu ordeno em nome de Jesus que qualquer célula irregular no meu corpo seque e morra. Declaro a vida de Deus regenerando meus tecidos e órgãos.",
+      "tags": ["câncer", "combate", "vida"]
+    },
+    {
+      "id": 308,
+      "titulo": "Saúde do Sistema Respiratório",
+      "texto": "Pai, limpa meus pulmões e minhas vias aéreas. Que o fôlego de vida flua livremente. Cura toda asma, bronquite ou cansaço respiratório agora.",
+      "tags": ["respiração", "pulmões", "fôlego"]
+    },
+    {
+      "id": 309,
+      "titulo": "Equilíbrio Hormonal e Glândulas",
+      "texto": "Espírito Santo, regula meu sistema endócrino. Que minha tireoide e demais glândulas funcionem perfeitamente, trazendo equilíbrio emocional e físico ao meu ser.",
+      "tags": ["hormônios", "tireoide", "equilíbrio"]
+    },
+    {
+      "id": 310,
+      "titulo": "Cura de Alergias e Problemas de Pele",
+      "texto": "Senhor, purifica meu sangue e minha pele. Retira toda mancha, coceira ou reação alérgica. Que minha pele reflita a saúde que vem do Teu Reino.",
+      "tags": ["pele", "alergia", "purificação"]
+    },
+    {
+      "id": 311,
+      "titulo": "Saúde Mental e Neurológica",
+      "texto": "Pai, abençoa meus neurônios e minhas conexões cerebrais. Afasta qualquer doença degenerativa e preserva minha memória e raciocínio até a velhice.",
+      "tags": ["cérebro", "neurologia", "memória"]
+    },
+    {
+      "id": 312,
+      "titulo": "Oração por Quem vai Passar por Cirurgia",
+      "texto": "Deus, guia as mãos dos médicos e enfermeiros. Que a cirurgia seja um sucesso e a recuperação seja rápida, sem complicações ou infecções. Tu és o Grande Cirurgião.",
+      "tags": ["cirurgia", "médicos", "recuperação"]
+    },
+    {
+      "id": 313,
+      "titulo": "Cura de Enxaquecas e Dores de Cabeça",
+      "texto": "Senhor, eu repreendo toda dor de cabeça pulsante e constante. Libera meu sistema nervoso de toda tensão. Recebo alívio e leveza agora.",
+      "tags": ["enxaqueca", "alívio", "paz"]
+    },
+    {
+      "id": 314,
+      "titulo": "Fortalecimento dos Ossos",
+      "texto": "Pai, fortalece minha estrutura óssea. Que meus ossos sejam firmes e resistentes. Protege-me contra osteoporose e qualquer tipo de fratura.",
+      "tags": ["ossos", "força", "estrutura"]
+    },
+    {
+      "id": 315,
+      "titulo": "Saúde do Sistema Urinário e Rins",
+      "texto": "Deus, abençoa meus rins. Que eles filtrem meu sangue com perfeição. Cura toda infecção, cálculo ou insuficiência, restaurando esses órgãos vitais.",
+      "tags": ["rins", "saúde", "filtro"]
+    },
+    {
+      "id": 316,
+      "titulo": "Oração contra a Diabetes e Taxas Altas",
+      "texto": "Senhor, regula o açúcar no meu sangue e meu colesterol. Que meu pâncreas funcione conforme o projeto original da Tua criação. Declaro taxas equilibradas.",
+      "tags": ["diabetes", "sangue", "equilíbrio"]
+    },
+    {
+      "id": 317,
+      "titulo": "Cura de Doenças Psicossomáticas",
+      "texto": "Pai, cura as doenças que nasceram na alma e afetaram o corpo. Onde houver somatização de mágoa ou estresse, que o Teu amor traga a cura física completa.",
+      "tags": ["alma", "corpo", "cura interior"]
+    },
+    {
+      "id": 318,
+      "titulo": "Saúde para Gestantes e o Feto",
+      "texto": "Senhor, abençoa a formação de cada órgão desse bebê. Que a mãe tenha uma gestação saudável, livre de pré-eclâmpsia ou riscos. O sangue de Jesus protege esse ventre.",
+      "tags": ["gestação", "bebê", "vida"]
+    },
+    {
+      "id": 319,
+      "titulo": "Renovo de Energia Física",
+      "texto": "Deus, sinto meu corpo pesado e cansado. Renova minhas células, dá-me vigor e disposição para cumprir minhas tarefas com alegria e sem fadiga excessiva.",
+      "tags": ["vigor", "energia", "disposição"]
+    },
+    {
+      "id": 320,
+      "titulo": "Gratidão pela Saúde Perfeita",
+      "texto": "Obrigado, Senhor, porque o Teu plano para mim é de saúde e não de mal. Tomo posse da minha cura e agradeço pelo corpo são que Tu me deste. Amém.",
+      "tags": ["gratidão", "confissão", "saúde"]
+    }
+  ]
+}

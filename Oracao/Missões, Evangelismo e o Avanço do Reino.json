@@ -1,0 +1,126 @@
+{
+  "lote": 10,
+  "tema_principal": "Missões e Evangelismo",
+  "oracoes": [
+    {
+      "id": 181,
+      "titulo": "Oração pelos Campos Brancos",
+      "texto": "Senhor da ceifa, Tu disseste que os campos estão brancos, mas os trabalhadores são poucos. Envia mais operários para a Tua colheita e desperta a Tua Igreja para a urgência da missão.",
+      "tags": ["missões", "colheita", "chamado"]
+    },
+    {
+      "id": 182,
+      "titulo": "Ousadia para Pregar",
+      "texto": "Pai, dá-me a mesma ousadia que deste aos apóstolos. Que eu não me envergonhe do evangelho, mas anuncie com autoridade e amor as boas novas de salvação.",
+      "tags": ["ousadia", "evangelismo", "testemunho"]
+    },
+    {
+      "id": 183,
+      "titulo": "Proteção aos Missionários",
+      "texto": "Senhor, guarda os que estão em terras distantes, enfrentando perseguições e perigos. Sê o escudo deles, provê o sustento e protege suas famílias de todo mal.",
+      "tags": ["missionários", "proteção", "intercessão"]
+    },
+    {
+      "id": 184,
+      "titulo": "Abertura de Portas em Nações Fechadas",
+      "texto": "Deus, Tu és o Senhor das Nações. Abre portas onde há barreiras políticas ou religiosas. Que a Tua Palavra penetre nos lugares mais remotos e sombrios da terra.",
+      "tags": ["nações", "liberdade religiosa", "evangelho"]
+    },
+    {
+      "id": 185,
+      "titulo": "Pelos Povos Não Alcançados",
+      "texto": "Pai, olhamos para as etnias que ainda não ouviram o nome de Jesus. Move corações e levanta estratégias para que cada tribo, língua e povo Te conheça.",
+      "tags": ["povos", "salvação", "etnias"]
+    },
+    {
+      "id": 186,
+      "titulo": "Sensibilidade ao Espírito no Falar",
+      "texto": "Espírito Santo, sopra em meus ouvidos o que devo dizer a quem está sofrendo. Que eu seja sensível para identificar as oportunidades de falar do Teu amor.",
+      "tags": ["sensibilidade", "palavras", "ajuda"]
+    },
+    {
+      "id": 187,
+      "titulo": "Pelos que Sofrem Perseguição",
+      "texto": "Senhor, fortalece os cristãos perseguidos. Que a fé deles não esmoreça na prisão ou sob ameaça. Conforta-os e manifesta Tua justiça em favor deles.",
+      "tags": ["perseguição", "igreja sofredora", "força"]
+    },
+    {
+      "id": 188,
+      "titulo": "Unção para os Pregadores",
+      "texto": "Pai, derrama uma unção fresca sobre todos os pastores e evangelistas. Que ao abrirem a boca, o Teu Espírito convença o mundo do pecado, da justiça e do juízo.",
+      "tags": ["unção", "pregação", "espírito santo"]
+    },
+    {
+      "id": 189,
+      "titulo": "Pelos Meios de Comunicação Cristãos",
+      "texto": "Deus, abençoa a rádio, a TV e a internet que transmitem o evangelho. Que essas sementes digitais alcancem corações sedentos em lugares onde o pé não chega.",
+      "tags": ["mídia", "tecnologia", "alcance"]
+    },
+    {
+      "id": 190,
+      "titulo": "Pelos Vizinhos e Amigos",
+      "texto": "Senhor, coloco meus vizinhos e amigos em Tuas mãos. Que meu testemunho de vida fale mais alto que minhas palavras, atraindo-os para a Tua luz.",
+      "tags": ["vizinhança", "amizade", "exemplo"]
+    },
+    {
+      "id": 191,
+      "titulo": "Pelo Sustento Financeiro da Obra",
+      "texto": "Pai, move o coração da Igreja para ofertar com alegria. Que nunca falte recurso para os projetos missionários, construção de templos e ajuda aos pobres.",
+      "tags": ["ofertas", "finanças", "generosidade"]
+    },
+    {
+      "id": 192,
+      "titulo": "Oração pela Janela 10/40",
+      "texto": "Deus, clamamos pelas regiões com menor presença cristã no mundo. Quebras as fortalezas espirituais nesses locais e traz um avivamento sem precedentes.",
+      "tags": ["janela 10/40", "avivamento", "clame"]
+    },
+    {
+      "id": 193,
+      "titulo": "Pelos Tradutores da Bíblia",
+      "texto": "Senhor, abençoa aqueles que trabalham traduzindo as Escrituras para novas línguas. Dá-lhes clareza e paciência para que cada povo tenha a Bíblia em sua língua materna.",
+      "tags": ["tradução", "bíblia", "conhecimento"]
+    },
+    {
+      "id": 194,
+      "titulo": "Pela Unidade das Igrejas",
+      "texto": "Pai, que as denominações trabalhem em unidade pelo Teu Reino. Que o mundo nos reconheça pelo amor que temos uns pelos outros, conforme Jesus pediu.",
+      "tags": ["unidade", "corpo de cristo", "amor"]
+    },
+    {
+      "id": 195,
+      "titulo": "Pelos Novos Convertidos",
+      "texto": "Deus, guarda aqueles que acabaram de aceitar a Jesus. Que eles sejam discipulados com amor, criem raízes profundas na fé e não voltem atrás.",
+      "tags": ["novos convertidos", "discipulado", "raiz"]
+    },
+    {
+      "id": 196,
+      "titulo": "Contra a Indiferença Espiritual",
+      "texto": "Senhor, perdoa nossa apatia. Acende novamente o fogo do primeiro amor em nossos corações, para que o desejo de salvar almas seja nossa prioridade.",
+      "tags": ["arrependimento", "fogo", "paixão"]
+    },
+    {
+      "id": 197,
+      "titulo": "Pelas Crianças no Campo Missionário",
+      "texto": "Pai, abençoa os filhos dos missionários. Que eles cresçam felizes e protegidos, servindo a Ti com alegria ao lado de seus pais.",
+      "tags": ["crianças", "família", "missões"]
+    },
+    {
+      "id": 198,
+      "titulo": "Pela Cura das Nações",
+      "texto": "Senhor, traz cura para as terras feridas pela guerra e pelo ódio. Que o Evangelho da Paz restaure a dignidade humana e traga reconciliação aos povos.",
+      "tags": ["paz mundial", "cura", "nações"]
+    },
+    {
+      "id": 199,
+      "titulo": "Preparação para a Volta de Cristo",
+      "texto": "Maranata! Ora vem, Senhor Jesus. Ajuda-nos a viver de forma santa e irrepreensível enquanto trabalhamos para apressar a Tua vinda através do evangelismo.",
+      "tags": ["vinda de cristo", "esperança", "santidade"]
+    },
+    {
+      "id": 200,
+      "titulo": "Oração de Entrega Total",
+      "texto": "Eis-me aqui, Senhor. Usa-me como quiseres, onde quiseres e quando quiseres. Minha vida é um instrumento para a glória do Teu Reino. Amém.",
+      "tags": ["entrega", "disponibilidade", "missão"]
+    }
+  ]
+}

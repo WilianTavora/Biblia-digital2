@@ -1,0 +1,126 @@
+{
+  "lote": 14,
+  "tema_principal": "Causas Financeiras Urgentes",
+  "oracoes": [
+    {
+      "id": 261,
+      "titulo": "Socorro no Momento de Escassez",
+      "texto": "Senhor, Tu és o dono do ouro e da prata. Olhe para a minha conta e para as minhas mãos vazias. Clamo por um milagre de provisão urgente para que eu possa honrar meus compromissos.",
+      "tags": ["urgência", "provisão", "milagre"]
+    },
+    {
+      "id": 262,
+      "titulo": "Oração para Quitar Dívidas",
+      "texto": "Pai, peço sabedoria e uma porta aberta para liquidar minhas dívidas. Tira esse peso dos meus ombros e me ensina a ser um administrador fiel de tudo o que Tu me dás.",
+      "tags": ["dívidas", "libertação", "finanças"]
+    },
+    {
+      "id": 263,
+      "titulo": "Quebra do Espírito de Miséria",
+      "texto": "Em nome de Jesus, eu repreendo todo espírito de perda e de saquitel furado. Declaro que o devorador não tem poder sobre o meu sustento e que a prosperidade do Reino me alcança.",
+      "tags": ["libertação", "miséria", "vitória"]
+    },
+    {
+      "id": 264,
+      "titulo": "Abertura de Porta de Emprego",
+      "texto": "Senhor, coloco meu currículo em Tuas mãos. Que a minha qualificação encontre a oportunidade certa. Abre uma porta que ninguém pode fechar e me concede favor diante dos contratantes.",
+      "tags": ["emprego", "trabalho", "oportunidade"]
+    },
+    {
+      "id": 265,
+      "titulo": "Pelo Pão de Cada Dia",
+      "texto": "Deus, como cuidaste do povo no deserto com o maná, peço que não falte o essencial em minha mesa hoje. Confio na Tua promessa de que nada faltará aos que Te buscam.",
+      "tags": ["sustento", "fé", "provisão"]
+    },
+    {
+      "id": 266,
+      "titulo": "Sabedoria para Negociar",
+      "texto": "Espírito Santo, dá-me as palavras certas para negociar prazos e valores. Que haja compreensão da outra parte e que consigamos um acordo justo para todos.",
+      "tags": ["negociação", "sabedoria", "acordo"]
+    },
+    {
+      "id": 267,
+      "titulo": "Multiplicação dos Recursos",
+      "texto": "Senhor, abençoa o pouco que tenho para que ele se torne muito. Que o meu salário renda, que minhas economias cresçam e que eu possa ser generoso mesmo no pouco.",
+      "tags": ["multiplicação", "bênção", "generosidade"]
+    },
+    {
+      "id": 268,
+      "titulo": "Oração do Empreendedor em Crise",
+      "texto": "Pai, traga luz e ideias novas para o meu negócio. Se as vendas caíram, mostra-me o caminho da inovação. Que a minha empresa seja um testemunho da Tua fidelidade.",
+      "tags": ["negócios", "crise", "estratégia"]
+    },
+    {
+      "id": 269,
+      "titulo": "Contra o Medo da Falência",
+      "texto": "Deus, afasta de mim o pavor do amanhã. Minha segurança não está na economia do mundo, mas na Rocha que é Cristo. Recebo paz para trabalhar e crescer.",
+      "tags": ["confiança", "paz", "segurança"]
+    },
+    {
+      "id": 270,
+      "titulo": "Pela Restituição do que foi Perdido",
+      "texto": "Senhor, a Tua palavra diz que restituirás os anos que o gafanhoto comeu. Eu clamo pela restituição financeira de tudo o que me foi roubado ou perdido injustamente.",
+      "tags": ["restituição", "justiça", "milagre"]
+    },
+    {
+      "id": 271,
+      "titulo": "Liberação de Pagamentos Atrasados",
+      "texto": "Pai, toca no coração e nas mãos daqueles que me devem. Que os pagamentos atrasados sejam liberados e que o fluxo financeiro da minha vida seja destravado hoje.",
+      "tags": ["recebimento", "destrave", "justiça"]
+    },
+    {
+      "id": 272,
+      "titulo": "Oração pela Venda de um Bem",
+      "texto": "Senhor, apresento este bem (casa/carro/objeto) que preciso vender. Envia o comprador certo, no tempo certo e por um valor justo, para que este ciclo se feche com bênção.",
+      "tags": ["venda", "provisão", "negócio"]
+    },
+    {
+      "id": 273,
+      "titulo": "Cura da Compulsão por Gastos",
+      "texto": "Espírito Santo, dá-me domínio próprio. Ajuda-me a não buscar satisfação emocional nas compras e a ter disciplina para guardar e investir conforme a Tua vontade.",
+      "tags": ["domínio próprio", "disciplina", "equilíbrio"]
+    },
+    {
+      "id": 274,
+      "titulo": "Proteção contra Golpes e Perdas",
+      "texto": "Pai, blinda minhas contas e meus investimentos. Afasta pessoas mal-intencionadas e golpistas do meu caminho. Que o meu suor seja protegido pela Tua mão.",
+      "tags": ["proteção", "segurança", "finanças"]
+    },
+    {
+      "id": 275,
+      "titulo": "Pela Prosperidade da Família",
+      "texto": "Senhor, abençoa o lar de cada parente meu. Que não haja necessidade extrema entre os meus e que possamos ajudar uns aos outros em tempos de dificuldade.",
+      "tags": ["família", "unanimidade", "ajuda"]
+    },
+    {
+      "id": 276,
+      "titulo": "Gratidão pela Provisão que Virá",
+      "texto": "Deus, eu ainda não vejo a solução, mas já Te agradeço pela resposta. Minha fé antecipa o milagre e eu descanso na certeza de que Tu és Fiel.",
+      "tags": ["gratidão", "fé", "profético"]
+    },
+    {
+      "id": 277,
+      "titulo": "Oração por um Novo Investimento",
+      "texto": "Pai, se for para o meu crescimento, abençoa este novo passo financeiro. Que eu tenha discernimento para não entrar em laços e colher frutos bons no futuro.",
+      "tags": ["investimento", "futuro", "sabedoria"]
+    },
+    {
+      "id": 278,
+      "titulo": "Libertação de Maldições Financeiras",
+      "texto": "Em nome de Jesus, corto toda palavra de derrota lançada sobre minha linhagem econômica. Sou herdeiro de bênçãos e declaro o fim da escassez na minha geração.",
+      "tags": ["quebra de maldição", "libertação", "herança"]
+    },
+    {
+      "id": 279,
+      "titulo": "Pela Direção em Processos de Herança",
+      "texto": "Senhor, que a justiça prevaleça em questões familiares de herança. Que não haja briga, mas um consenso justo e que os recursos cheguem a quem de direito.",
+      "tags": ["justiça", "família", "herança"]
+    },
+    {
+      "id": 280,
+      "titulo": "Selo de Prosperidade Divina",
+      "texto": "Consagro minha carteira, meu trabalho e meus ganhos a Ti. Que eu prospere para abençoar o Teu Reino e ser canal de vida na terra. Amém.",
+      "tags": ["consagração", "prosperidade", "finalização"]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "lote": 3,
+  "tema_principal": "Família e Relacionamentos",
+  "oracoes": [
+    {
+      "id": 41,
+      "titulo": "Consagração do Lar",
+      "texto": "Senhor, entro em minha casa e peço que Tua presença preencha cada cômodo. Que os anjos acampem ao redor deste lar e que nenhuma discórdia encontre lugar aqui.",
+      "tags": ["lar", "proteção", "paz"]
+    },
+    {
+      "id": 42,
+      "titulo": "Restauração do Casamento",
+      "texto": "Pai, cura as feridas entre marido e mulher. Remove todo orgulho e falta de perdão. Que o amor que os uniu seja renovado e fortalecido pelo Teu Espírito.",
+      "tags": ["casamento", "restauração", "amor"]
+    },
+    {
+      "id": 43,
+      "titulo": "Pelos Filhos no Caminho do Senhor",
+      "texto": "Deus, guarda o coração dos meus filhos. Que eles tenham sede da Tua Palavra e que as amizades ao redor deles sejam influência para o bem e para a santidade.",
+      "tags": ["filhos", "caminho", "proteção"]
+    },
+    {
+      "id": 44,
+      "titulo": "Libertação de Conflitos Familiares",
+      "texto": "Em nome de Jesus, eu repreendo todo espírito de contenda e divisão na minha parentela. Declaro que o perdão flui e a união prevalece entre nós.",
+      "tags": ["conflito", "união", "família"]
+    },
+    {
+      "id": 45,
+      "titulo": "Oração pela Gestante e o Bebê",
+      "texto": "Senhor, abençoa este ventre. Que a criança cresça com saúde e que o parto seja tranquilo. Consagramos a vida deste bebê ao Teu serviço desde agora.",
+      "tags": ["gestação", "bebê", "vida"]
+    },
+    {
+      "id": 46,
+      "titulo": "Sabedoria na Criação de Filhos",
+      "texto": "Pai, dá-me paciência e sabedoria para educar meus filhos nos Teus preceitos. Que eu seja um exemplo vivo de fé e caráter para eles.",
+      "tags": ["educação", "sabedoria", "exemplo"]
+    },
+    {
+      "id": 47,
+      "titulo": "Pela Conversão de Parentes",
+      "texto": "Senhor, toca o coração daqueles na minha família que ainda não Te conhecem. Remove as escamas dos olhos deles e revela Tua salvação e amor.",
+      "tags": ["salvação", "evangelismo", "família"]
+    },
+    {
+      "id": 48,
+      "titulo": "Proteção contra Traição",
+      "texto": "Deus, blinda meu relacionamento contra toda tentação ou interferência externa. Que a fidelidade e a confiança sejam as colunas do meu lar.",
+      "tags": ["fidelidade", "blindagem", "relacionamento"]
+    },
+    {
+      "id": 49,
+      "titulo": "Oração pelos Idosos da Família",
+      "texto": "Senhor, dá força e saúde aos nossos anciãos. Que eles se sintam amados e valorizados, e que a paz de Cristo guarde seus corações nesta fase da vida.",
+      "tags": ["idosos", "honra", "saúde"]
+    },
+    {
+      "id": 50,
+      "titulo": "Pela Cura de Relacionamentos Rompidos",
+      "texto": "Pai, coloco em Tuas mãos aquele parente com quem não falo mais. Tira a mágoa e prepara o momento certo para a reconciliação e o abraço de paz.",
+      "tags": ["reconciliação", "perdão", "cura"]
+    },
+    {
+      "id": 51,
+      "titulo": "Bênção sobre a Mesa e Alimento",
+      "texto": "Obrigado, Deus, pela comunhão ao redor da nossa mesa. Que nunca falte o pão, mas sobretudo, que nunca falte a alegria de estarmos juntos em Ti.",
+      "tags": ["comunhão", "gratidão", "alimento"]
+    },
+    {
+      "id": 52,
+      "titulo": "Oração para Encontrar um Cônjuge",
+      "texto": "Senhor, prepara meu coração para a pessoa que Tu tens para mim. Que seja um relacionamento baseado na Tua vontade e que glorifique o Teu nome.",
+      "tags": ["solteiros", "propósito", "casamento"]
+    },
+    {
+      "id": 53,
+      "titulo": "Pelo Futuro dos Jovens",
+      "texto": "Deus, guia os passos dos jovens da nossa casa. Dá-lhes clareza sobre carreira e propósito, livrando-os das armadilhas do mundo.",
+      "tags": ["jovens", "futuro", "direção"]
+    },
+    {
+      "id": 54,
+      "titulo": "Paz entre Irmãos",
+      "texto": "Senhor, que o amor fraternal seja maior que qualquer disputa. Que meus filhos (ou eu e meus irmãos) vivamos em harmonia e suporte mútuo.",
+      "tags": ["irmãos", "harmonia", "amizade"]
+    },
+    {
+      "id": 55,
+      "titulo": "Oração de Proteção para Viagens em Família",
+      "texto": "Pai, pedimos Tua guarda sobre este trajeto. Que Teus anjos livrem nosso veículo de acidentes e que nossa ida e vinda sejam abençoadas.",
+      "tags": ["viagem", "segurança", "proteção"]
+    },
+    {
+      "id": 56,
+      "titulo": "Pela Libertação de Vícios na Família",
+      "texto": "Senhor, quebra as correntes da dependência que afligem meu familiar. Traz libertação total e restaura a dignidade e a saúde dele(a) pelo Teu poder.",
+      "tags": ["libertação", "vícios", "esperança"]
+    },
+    {
+      "id": 57,
+      "titulo": "Oração de Gratidão pelos Pais",
+      "texto": "Deus, abençoa meus pais com dias longos e cheios de saúde. Retribui a eles todo amor e sacrifício que fizeram por mim ao longo dos anos.",
+      "tags": ["pais", "honra", "gratidão"]
+    },
+    {
+      "id": 58,
+      "titulo": "Pela Mansidão no Falar",
+      "texto": "Espírito Santo, controla minha língua dentro de casa. Que minhas palavras sejam temperadas com sal e tragam cura, não feridas, aos meus amados.",
+      "tags": ["mansidão", "comunicação", "lar"]
+    },
+    {
+      "id": 59,
+      "titulo": "Oração por Viúvos e Órfãos",
+      "texto": "Senhor, sê o amparo para quem perdeu um ente querido na família. Preenche o vazio com Teu consolo e provê tudo o que for necessário para o sustento deles.",
+      "tags": ["consolo", "luto", "provisão"]
+    },
+    {
+      "id": 60,
+      "titulo": "Pela Unidade no Espírito",
+      "texto": "Pai, que nossa família tenha um só propósito: Te servir. Que a unidade do Espírito seja o vínculo que nos mantém firmes diante de qualquer tempestade.",
+      "tags": ["unidade", "espiritualidade", "fortaleza"]
+    }
+  ]
+}

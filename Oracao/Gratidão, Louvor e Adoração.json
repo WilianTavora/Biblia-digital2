@@ -1,0 +1,126 @@
+{
+  "lote": 7,
+  "tema_principal": "Gratidão, Louvor e Adoração",
+  "oracoes": [
+    {
+      "id": 121,
+      "titulo": "Sacrifício de Louvor",
+      "texto": "Senhor, mesmo quando as circunstâncias são difíceis, escolho Te louvar. Entrego a Ti meu sacrifício de gratidão, pois a Tua bondade não depende do que eu vejo, mas de Quem Tu és.",
+      "tags": ["louvor", "adoração", "fidelidade"]
+    },
+    {
+      "id": 122,
+      "titulo": "Gratidão pelas Pequenas Coisas",
+      "texto": "Pai, obrigado pelo fôlego de vida, pelo alimento à mesa e pelo teto que me abriga. Ensina-me a nunca desprezar os pequenos milagres que Tu realizas todos os dias.",
+      "tags": ["gratidão", "simplicidade", "reconhecimento"]
+    },
+    {
+      "id": 123,
+      "titulo": "Adoração à Tua Majestade",
+      "texto": "Digno és Tu, Senhor, de receber glória, honra e poder. Prostro-me diante da Tua grandeza e reconheço que não há outro Deus além de Ti em toda a terra.",
+      "tags": ["majestade", "honra", "soberania"]
+    },
+    {
+      "id": 124,
+      "titulo": "Obrigado pela Salvação",
+      "texto": "Deus, obrigado pelo maior presente de todos: Jesus Cristo. Agradeço pelo perdão dos meus pecados e pela esperança da vida eterna ao Teu lado.",
+      "tags": ["salvação", "jesus", "eternidade"]
+    },
+    {
+      "id": 125,
+      "titulo": "Louvor pela Tua Criação",
+      "texto": "Senhor, os céus declaram a Tua glória e o firmamento as obras das Tuas mãos. Exalto-Te pela beleza da natureza e pela perfeição com que criaste todas as coisas.",
+      "tags": ["criação", "natureza", "glória"]
+    },
+    {
+      "id": 126,
+      "titulo": "Gratidão pela Tua Fidelidade",
+      "texto": "Pai, olho para trás e vejo que em nenhum momento Tu me deixaste só. Obrigado por ser o Deus que cumpre Suas promessas e cuja fidelidade dura para sempre.",
+      "tags": ["fidelidade", "testemunho", "gratidão"]
+    },
+    {
+      "id": 127,
+      "titulo": "Adoração no Lugar Secreto",
+      "texto": "Senhor, neste momento a sós Contigo, eu apenas Te adoro. Não peço nada, apenas desfruto da Tua doce presença. Tu és o meu prazer e minha herança.",
+      "tags": ["intimidade", "lugar secreto", "presença"]
+    },
+    {
+      "id": 128,
+      "titulo": "Louvor por Ser Meu Pastor",
+      "texto": "Obrigado, Jesus, por seres o bom Pastor que me guia a águas tranquilas e pastos verdejantes. Sinto-me seguro e suprido sob o Teu cuidado.",
+      "tags": ["pastor", "cuidado", "segurança"]
+    },
+    {
+      "id": 129,
+      "titulo": "Gratidão pela Minha História",
+      "texto": "Deus, agradeço por cada capítulo da minha vida, inclusive os difíceis, pois eles me moldaram. Sou grato por tudo o que superei com a Tua ajuda.",
+      "tags": ["história", "superação", "vida"]
+    },
+    {
+      "id": 130,
+      "titulo": "Adoração ao Deus Que Provê",
+      "texto": "Jeová Jiré, eu Te exalto. Tu és o Deus da minha provisão. Obrigado por cuidar das minhas necessidades antes mesmo de eu clamar por elas.",
+      "tags": ["provisão", "jeová jiré", "sustento"]
+    },
+    {
+      "id": 131,
+      "titulo": "Gratidão pela Igreja e Comunhão",
+      "texto": "Senhor, obrigado pela minha família na fé. Agradeço pelos meus irmãos e irmãs em Cristo que caminham comigo e me fortalecem na jornada.",
+      "tags": ["igreja", "comunhão", "irmãos"]
+    },
+    {
+      "id": 132,
+      "titulo": "Louvor pela Tua Palavra Viva",
+      "texto": "Pai, obrigado porque a Tua Palavra é viva e eficaz. Ela me instrui, me corrige e me alimenta. Bendito seja o Teu nome pela revelação contida nas Escrituras.",
+      "tags": ["bíblia", "revelação", "palavra"]
+    },
+    {
+      "id": 133,
+      "titulo": "Obrigado pela Saúde das Emoções",
+      "texto": "Espírito Santo, agradeço pelo equilíbrio e pela paz que Tu puseste em meu coração. Sou grato por ter uma mente sã e um espírito descansado em Ti.",
+      "tags": ["saúde mental", "paz", "gratidão"]
+    },
+    {
+      "id": 134,
+      "titulo": "Adoração ao Deus de Amor",
+      "texto": "Deus é amor, e eu Te adoro por essa essência. Obrigado por me amar primeiro, incondicionalmente, mesmo sem eu merecer nada.",
+      "tags": ["amor de deus", "graça", "adoração"]
+    },
+    {
+      "id": 135,
+      "titulo": "Gratidão pelo Dia Que Termina",
+      "texto": "Senhor, ao fim deste dia, meu coração transborda gratidão. Obrigado pelos livramentos, pelas vitórias e até pelas lições que aprendi hoje.",
+      "tags": ["noite", "gratidão", "reflexão"]
+    },
+    {
+      "id": 136,
+      "titulo": "Louvor pela Vitória na Cruz",
+      "texto": "Exalto-Te, Cristo, porque na cruz Tu venceste a morte, o inferno e o pecado. Teu sangue me deu vitória e hoje sou mais que vencedor em Ti.",
+      "tags": ["vitória", "cruz", "redenção"]
+    },
+    {
+      "id": 137,
+      "titulo": "Gratidão pela Oportunidade de Servir",
+      "texto": "Pai, obrigado por me confiares um ministério e por me usares para abençoar outras vidas. É uma honra ser Teu cooperador na terra.",
+      "tags": ["serviço", "ministério", "honra"]
+    },
+    {
+      "id": 138,
+      "titulo": "Adoração ao Deus Eterno",
+      "texto": "Tu és o Alfa e o Ômega, o Princípio e o Fim. Adoro-Te porque Tu estás acima do tempo e governas sobre todas as eras com justiça.",
+      "tags": ["eterno", "soberania", "alfa e ômega"]
+    },
+    {
+      "id": 139,
+      "titulo": "Obrigado pela Resposta das Orações",
+      "texto": "Senhor, agradeço pelas orações respondidas e também por aquelas que disseste 'não' ou 'espera', pois sei que o Teu cuidado me protege do mal.",
+      "tags": ["oração", "resposta", "confiança"]
+    },
+    {
+      "id": 140,
+      "titulo": "Louvor pela Alegria do Senhor",
+      "texto": "Pai, a Tua alegria é a minha força. Eu Te louvo porque essa alegria não depende de risos, mas da convicção de que pertenço a Ti para sempre.",
+      "tags": ["alegria", "força", "adoração"]
+    }
+  ]
+}

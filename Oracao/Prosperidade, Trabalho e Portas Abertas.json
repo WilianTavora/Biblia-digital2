@@ -1,0 +1,126 @@
+{
+  "lote": 2,
+  "tema_principal": "Prosperidade e Portas Abertas",
+  "oracoes": [
+    {
+      "id": 21,
+      "titulo": "Oração pela Abertura de Portas",
+      "texto": "Senhor, Tu que tens a chave de Davi, que abre e ninguém fecha, abre hoje as portas de oportunidade na minha vida. Que o caminho que estava travado seja liberado pelo Teu poder.",
+      "tags": ["oportunidade", "portas abertas", "avanço"]
+    },
+    {
+      "id": 22,
+      "titulo": "Prosperidade no Trabalho",
+      "texto": "Pai, abençoa as obras das minhas mãos. Que meu trabalho seja produtivo, que eu encontre favor diante de superiores e clientes, e que o fruto do meu esforço seja multiplicado.",
+      "tags": ["trabalho", "carreira", "sucesso"]
+    },
+    {
+      "id": 23,
+      "titulo": "Libertação da Escassez",
+      "texto": "Em nome de Jesus, eu repreendo o espírito de miséria e devorador da minha vida financeira. Declaro que a fonte da provisão de Deus é inesgotável e eu viverei o transbordar.",
+      "tags": ["finanças", "libertação", "provisão"]
+    },
+    {
+      "id": 24,
+      "titulo": "Sabedoria nos Negócios",
+      "texto": "Senhor, dá-me a sabedoria de Salomão para gerir meus recursos e negócios. Que eu saiba discernir os tempos e as melhores estratégias para prosperar com integridade.",
+      "tags": ["negócios", "sabedoria", "estratégia"]
+    },
+    {
+      "id": 25,
+      "titulo": "Pelo Pão de Cada Dia",
+      "texto": "Pai Celestial, como ensinado na Tua oração, pedimos o pão cotidiano. Que nunca falte o sustento em minha mesa e que eu tenha o suficiente para compartilhar com quem precisa.",
+      "tags": ["sustento", "gratidão", "provisão"]
+    },
+    {
+      "id": 26,
+      "titulo": "Oração contra Dívidas",
+      "texto": "Senhor, ajuda-me a quitar minhas dívidas e a ser um bom mordomo do que me confiaste. Traga luz sobre minhas finanças e me ensine o caminho da liberdade financeira.",
+      "tags": ["dívidas", "liberdade", "finanças"]
+    },
+    {
+      "id": 27,
+      "titulo": "Favor e Graça Profissional",
+      "texto": "Deus, que a Tua graça me preceda em reuniões e entrevistas. Que minha presença transmita confiança e que eu seja visto como alguém essencial onde eu estiver.",
+      "tags": ["entrevista", "graça", "favor"]
+    },
+    {
+      "id": 28,
+      "titulo": "Proteção do Patrimônio",
+      "texto": "Consagro meus bens, minha casa e meus veículos ao Senhor. Que o inimigo não toque no que Deus me deu. Selo minha herança com o sangue de Jesus.",
+      "tags": ["patrimônio", "proteção", "bens"]
+    },
+    {
+      "id": 29,
+      "titulo": "Criatividade e Ideias Novas",
+      "texto": "Espírito Santo, sopra em mim ideias criativas e projetos inovadores. Que eu seja um canal de soluções e que minha mente esteja aberta para o novo de Deus.",
+      "tags": ["criatividade", "ideias", "mente"]
+    },
+    {
+      "id": 30,
+      "titulo": "Pela Promoção e Honra",
+      "texto": "Senhor, a Tua Palavra diz que a honra vem de Ti. Se for do Teu querer, eleva-me em meu ambiente de trabalho para que eu possa influenciar mais pessoas para o Teu Reino.",
+      "tags": ["promoção", "honra", "influência"]
+    },
+    {
+      "id": 31,
+      "titulo": "Oração do Empreendedor",
+      "texto": "Deus, abençoa meu empreendimento. Que cada decisão seja guiada por Ti e que minha empresa seja um lugar de bênção para funcionários e clientes.",
+      "tags": ["empreendedorismo", "empresa", "bênção"]
+    },
+    {
+      "id": 32,
+      "titulo": "Quebra de Bloqueios Econômicos",
+      "texto": "Pai, remove todo impedimento espiritual que retém meus ganhos. Que as janelas do céu se abram e a chuva da Tua provisão caia sobre minha terra seca.",
+      "tags": ["destrave", "economia", "vitória"]
+    },
+    {
+      "id": 33,
+      "titulo": "Paciência no Tempo de Espera",
+      "texto": "Senhor, enquanto a porta não se abre, ensina-me a confiar. Não me deixe desistir antes do tempo da colheita, pois sei que fiel é Aquele que prometeu.",
+      "tags": ["espera", "paciência", "fé"]
+    },
+    {
+      "id": 34,
+      "titulo": "Oração pela Colheita",
+      "texto": "Deus, eu lancei as sementes com oração e trabalho. Agora eu clamo pela colheita cem vezes mais. Que o fruto seja doce e abundante em minha vida.",
+      "tags": ["colheita", "prosperidade", "frutos"]
+    },
+    {
+      "id": 35,
+      "titulo": "Diligência e Foco",
+      "texto": "Pai, afasta de mim a preguiça e a procrastinação. Dá-me um espírito diligente e focado para cumprir minhas metas e glorificar Teu nome através da excelência.",
+      "tags": ["foco", "disciplina", "excelência"]
+    },
+    {
+      "id": 36,
+      "titulo": "Paz no Ambiente de Trabalho",
+      "texto": "Senhor, dissipa toda inveja e discórdia no meu trabalho. Que eu seja um pacificador e que o ambiente se torne leve e propício para o crescimento de todos.",
+      "tags": ["paz", "ambiente", "relacionamentos"]
+    },
+    {
+      "id": 37,
+      "titulo": "Oração pela Direção de Carreira",
+      "texto": "Deus, mostra-me se estou no caminho certo. Se esta porta não for Tua, fecha-a; mas se for, dá-me a coragem para prosseguir com força total.",
+      "tags": ["direção", "carreira", "futuro"]
+    },
+    {
+      "id": 38,
+      "titulo": "Gratidão pela Fartura",
+      "texto": "Obrigado, Senhor, porque nunca me faltou nada. Celebro Tua fidelidade e declaro que meu coração não está no dinheiro, mas no Deus que me sustenta.",
+      "tags": ["gratidão", "fartura", "fidelidade"]
+    },
+    {
+      "id": 39,
+      "titulo": "Pelo Sucesso em Concursos/Provas",
+      "texto": "Espírito Santo, traz à memória tudo o que estudei. Dá-me calma e clareza mental para realizar esta prova e alcançar a aprovação que tanto busco.",
+      "tags": ["estudos", "sucesso", "concursos"]
+    },
+    {
+      "id": 40,
+      "titulo": "Bênção sobre as Vendas",
+      "texto": "Senhor, envia clientes que precisam do meu produto/serviço. Que cada transação seja justa e abençoada, trazendo satisfação a quem compra e prosperidade a quem vende.",
+      "tags": ["vendas", "clientes", "comércio"]
+    }
+  ]
+}

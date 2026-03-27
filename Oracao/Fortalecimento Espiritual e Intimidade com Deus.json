@@ -1,0 +1,126 @@
+{
+  "lote": 4,
+  "tema_principal": "Fortalecimento Espiritual e Intimidade",
+  "oracoes": [
+    {
+      "id": 61,
+      "titulo": "Sede da Tua Presença",
+      "texto": "Senhor, como a corça anseia pelas águas, minha alma anseia por Ti. Não permitas que eu me satisfaça com nada menos do que a Tua glória e a Tua face.",
+      "tags": ["intimidade", "adoração", "sede de Deus"]
+    },
+    {
+      "id": 62,
+      "titulo": "Renovação da Mente pela Palavra",
+      "texto": "Pai, que a Tua Palavra seja lâmpada para os meus pés. Renova minha mentalidade para que eu não me conforme com este mundo, mas seja transformado pela Tua verdade.",
+      "tags": ["bíblia", "transformação", "mente"]
+    },
+    {
+      "id": 63,
+      "titulo": "Oração por Mais Fé",
+      "texto": "Senhor, eu creio, mas ajuda-me na minha falta de fé. Aumenta minha confiança em Tuas promessas, mesmo quando as circunstâncias dizem o contrário.",
+      "tags": ["fé", "confiança", "fortalecimento"]
+    },
+    {
+      "id": 64,
+      "titulo": "Batismo com o Espírito Santo",
+      "texto": "Espírito Santo, inunda-me. Batiza-me com Teu fogo e reveste-me de poder para ser Tua testemunha. Que os Teus dons fluam através da minha vida.",
+      "tags": ["espírito santo", "poder", "unção"]
+    },
+    {
+      "id": 65,
+      "titulo": "Coração de Adorador",
+      "texto": "Pai, que minha vida seja um louvor contínuo. Mesmo nas lutas, que dos meus lábios saiam ações de graças e um coração que Te adora em espírito e em verdade.",
+      "tags": ["louvor", "adoração", "gratidão"]
+    },
+    {
+      "id": 66,
+      "titulo": "Resistência à Tentação",
+      "texto": "Senhor, vigia meu coração. Quando a tentação bater à porta, dá-me o escape e a força para dizer não ao pecado e sim à Tua santidade.",
+      "tags": ["santidade", "vigilância", "vitória"]
+    },
+    {
+      "id": 67,
+      "titulo": "Discernimento Espiritual",
+      "texto": "Deus, dá-me olhos espirituais para ver o que Tu vês. Que eu saiba distinguir entre a Tua voz, a minha carne e os ataques do inimigo.",
+      "tags": ["discernimento", "visão", "direção"]
+    },
+    {
+      "id": 68,
+      "titulo": "Pelo Fruto do Espírito",
+      "texto": "Pai, cultiva em mim o amor, a alegria, a paz, a paciência, a amabilidade, a bondade, a fidelidade, a mansidão e o domínio próprio. Que eu seja como Jesus.",
+      "tags": ["caráter", "fruto do espírito", "crescimento"]
+    },
+    {
+      "id": 69,
+      "titulo": "Consagração do Tempo",
+      "texto": "Senhor, ensina-me a remir o tempo. Que minhas prioridades estejam alinhadas com o Teu Reino e que eu não desperdice a vida com coisas vãs.",
+      "tags": ["tempo", "prioridade", "foco"]
+    },
+    {
+      "id": 70,
+      "titulo": "Fortaleza na Tribulação",
+      "texto": "Deus, Tu és meu refúgio e fortaleza. Quando as águas rugirem, manterei meus olhos em Ti. Fortalece minhas mãos para a batalha e meus pés para a subida.",
+      "tags": ["refúgio", "tribulação", "coragem"]
+    },
+    {
+      "id": 71,
+      "titulo": "Humildade Diante da Cruz",
+      "texto": "Pai, remove de mim todo orgulho e autossuficiência. Que eu entenda que sem Ti nada posso fazer e que toda glória pertence somente a Ti.",
+      "tags": ["humildade", "dependência", "cruz"]
+    },
+    {
+      "id": 72,
+      "titulo": "Oração pelo Ministério",
+      "texto": "Senhor, abençoa meu chamado na igreja. Que eu sirva com excelência, amor e temor, sendo um instrumento útil nas Tuas mãos para edificar vidas.",
+      "tags": ["serviço", "ministério", "chamado"]
+    },
+    {
+      "id": 73,
+      "titulo": "Revelação do Propósito",
+      "texto": "Deus, mostra-me para que nasci. Alinha meus sonhos aos Teus e guia meus passos para que eu cumpra cabalmente a missão que me designaste na terra.",
+      "tags": ["propósito", "missão", "destino"]
+    },
+    {
+      "id": 74,
+      "titulo": "Paz Profunda no Espírito",
+      "texto": "Jesus, Tu disseste 'Deixo-vos a paz'. Eu recebo essa paz agora. Que ela guarde meu coração e minha mente, expulsando todo medo e perturbação.",
+      "tags": ["paz", "descanso", "espiritualidade"]
+    },
+    {
+      "id": 75,
+      "titulo": "Intercessão pelo Próximo",
+      "texto": "Senhor, coloca em mim um coração intercessor. Que eu sinta a dor dos outros e clame com fervor por aqueles que estão perdidos ou sofrendo.",
+      "tags": ["intercessão", "amor", "oração"]
+    },
+    {
+      "id": 76,
+      "titulo": "Poder no Jejum",
+      "texto": "Pai, enquanto consagro meu corpo através do jejum, que meu espírito se torne sensível à Tua voz. Que as cadeias caiam e o entendimento se abra.",
+      "tags": ["jejum", "consagração", "poder"]
+    },
+    {
+      "id": 77,
+      "titulo": "Firmeza na Rocha",
+      "texto": "Senhor, edifica minha vida sobre a Rocha. Que venham ventos e tempestades, eu não cairei, pois minha fé está alicerçada em Jesus Cristo.",
+      "tags": ["firmeza", "alicerce", "fé"]
+    },
+    {
+      "id": 78,
+      "titulo": "Oração de Arrependimento",
+      "texto": "Deus, sonda-me e conhece meu coração. Se houver em mim algum caminho mau, guia-me pelo caminho eterno. Lava-me e serei mais branco que a neve.",
+      "tags": ["arrependimento", "confissão", "limpeza"]
+    },
+    {
+      "id": 79,
+      "titulo": "Paixão pelas Almas",
+      "texto": "Senhor, dá-me um coração que chore por aqueles que não Te conhecem. Usa minha boca para anunciar as boas novas e minha vida para demonstrar Teu amor.",
+      "tags": ["evangelismo", "almas", "compaixão"]
+    },
+    {
+      "id": 80,
+      "titulo": "Perseverança até o Fim",
+      "texto": "Pai, ajuda-me a completar a carreira e guardar a fé. Que eu não olhe para trás, mas prossiga para o alvo, visando o prêmio da soberana vocação.",
+      "tags": ["perseverança", "fidelidade", "alvo"]
+    }
+  ]
+}

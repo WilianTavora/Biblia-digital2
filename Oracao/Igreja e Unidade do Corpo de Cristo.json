@@ -1,0 +1,126 @@
+{
+  "lote": 18,
+  "tema_principal": "Igreja e Unidade do Corpo de Cristo",
+  "oracoes": [
+    {
+      "id": 341,
+      "titulo": "Oração pela Unidade da Igreja",
+      "texto": "Pai, como Jesus orou, pedimos que sejamos um. Que as divisões doutrinárias e o orgulho denominacional caiam por terra, para que o mundo creia que Tu O enviaste através do nosso amor mútuo.",
+      "tags": ["unidade", "amor", "comunhão"]
+    },
+    {
+      "id": 182,
+      "titulo": "Pelo Avivamento Espiritual",
+      "texto": "Senhor, aviva a Tua obra no meio dos anos. Traz de volta o fogo do primeiro amor e a paixão pela santidade. Que a Tua Igreja não seja apenas uma instituição, mas um organismo vivo e poderoso.",
+      "tags": ["avivamento", "fogo", "santidade"]
+    },
+    {
+      "id": 343,
+      "titulo": "Proteção contra Falsos Ensinos",
+      "texto": "Deus, guarda o Teu rebanho de lobos devoradores e doutrinas de homens. Que a Tua Igreja permaneça firme na Rocha da Palavra e que o discernimento do Espírito proteja cada membro.",
+      "tags": ["doutrina", "discernimento", "proteção"]
+    },
+    {
+      "id": 344,
+      "titulo": "Pelo Fortalecimento dos Pequenos Grupos",
+      "texto": "Pai, abençoa as células e pequenos grupos. Que nestes lares haja cura, discipulado real e uma comunhão tão profunda quanto a da igreja primitiva.",
+      "tags": ["células", "discipulado", "comunhão"]
+    },
+    {
+      "id": 345,
+      "titulo": "Unção para os Músicos e Ministros",
+      "texto": "Senhor, que a adoração em nossos templos não seja um show, mas um encontro real Contigo. Unge cada músico e cantor para que as correntes se quebrem durante o louvor.",
+      "tags": ["louvor", "unção", "adoração"]
+    },
+    {
+      "id": 346,
+      "titulo": "Pelos Novos Membros",
+      "texto": "Deus, recebe com amor cada pessoa que decidiu caminhar conosco. Que elas se sintam acolhidas, criem raízes e descubram seus dons para servir ao Teu Reino.",
+      "tags": ["acolhimento", "discipulado", "novos membros"]
+    },
+    {
+      "id": 347,
+      "titulo": "Pela Escola Bíblica Dominical (EBD)",
+      "texto": "Pai, abençoa o ensino da Tua Palavra. Que cada aula seja uma oportunidade de crescimento intelectual e espiritual, formando cristãos maduros e fundamentados.",
+      "tags": ["ensino", "ebd", "conhecimento"]
+    },
+    {
+      "id": 348,
+      "titulo": "Libertação de Fofocas e Divisões",
+      "texto": "Em nome de Jesus, repreendemos todo espírito de discórdia e murmuração dentro da congregação. Que nossa boca seja usada apenas para edificar e consolar.",
+      "tags": ["paz", "unidade", "santidade"]
+    },
+    {
+      "id": 349,
+      "titulo": "Pelo Ministério de Diaconia e Social",
+      "texto": "Senhor, fortalece os que servem nas mesas e cuidam dos necessitados. Que a Igreja seja o braço estendido de Deus para os pobres, órfãos e viúvas da nossa comunidade.",
+      "tags": ["serviço", "diaconia", "ajuda social"]
+    },
+    {
+      "id": 350,
+      "titulo": "Oração pelos Afastados",
+      "texto": "Pai, traz de volta aqueles que por algum motivo se feriram ou se desviaram da comunhão. Que o Teu Espírito os convença do Teu amor e que eles encontrem um caminho de retorno.",
+      "tags": ["reconciliação", "amor", "retorno"]
+    },
+    {
+      "id": 351,
+      "titulo": "Pela Reunião de Oração",
+      "texto": "Deus, que o fogo do altar nunca se apague. Fortalece os guerreiros que se reúnem para clamar. Que as respostas venham do céu e impactem a nossa realidade física.",
+      "tags": ["oração", "intercessão", "poder"]
+    },
+    {
+      "id": 352,
+      "titulo": "Pelos Líderes de Departamentos",
+      "texto": "Senhor, dá sabedoria e paciência a quem lidera mulheres, homens, jovens e crianças. Que cada líder seja um exemplo de submissão e temor a Ti.",
+      "tags": ["liderança", "exemplo", "ministérios"]
+    },
+    {
+      "id": 353,
+      "titulo": "Proteção Espiritual do Templo",
+      "texto": "Pai, consagramos o prédio e o lugar de reunião. Que seja um território santo, onde o inimigo não tenha acesso e onde os aflitos encontrem refúgio imediato.",
+      "tags": ["consagração", "templo", "proteção"]
+    },
+    {
+      "id": 354,
+      "titulo": "Pelo Envio de Novos Missionários",
+      "texto": "Deus, levanta no nosso meio aqueles que serão enviados às nações. Que a nossa Igreja seja uma igreja missionária, que ora, contribui e vai.",
+      "tags": ["missões", "chamado", "envio"]
+    },
+    {
+      "id": 355,
+      "titulo": "Oração pela Saúde dos Pastores",
+      "texto": "Senhor, preserva a saúde física e mental dos Teus servos. Que eles não sofram com o esgotamento, mas encontrem em Ti a fonte de vigor diário.",
+      "tags": ["pastores", "saúde", "renovo"]
+    },
+    {
+      "id": 356,
+      "titulo": "Pela Transparência e Honestidade Financeira",
+      "texto": "Pai, que todos os recursos da Igreja sejam administrados com temor e transparência. Que cada centavo seja usado para a expansão do Reino e auxílio aos santos.",
+      "tags": ["finanças", "mordomia", "integridade"]
+    },
+    {
+      "id": 357,
+      "titulo": "Gratidão pelos Irmãos em Cristo",
+      "texto": "Obrigado, Deus, por não nos deixares sozinhos. Agradeço pela vida de cada irmão que ora por mim e que me estende a mão nos momentos de luta.",
+      "tags": ["gratidão", "irmandade", "comunhão"]
+    },
+    {
+      "id": 358,
+      "titulo": "Pelo Batismo nas Águas e no Espírito",
+      "texto": "Senhor, que vejamos muitos novos convertidos descendo às águas e sendo revestidos com o poder do alto. Queremos ver a manifestação dos Teus dons.",
+      "tags": ["batismo", "espírito santo", "crescimento"]
+    },
+    {
+      "id": 359,
+      "titulo": "Contra a Frieza Espiritual",
+      "texto": "Pai, retira toda a apatia e o formalismo religioso. Não queremos apenas rituais, queremos a Tua glória manifesta e corações ardentes pela Tua presença.",
+      "tags": ["avivamento", "frieza", "fogo"]
+    },
+    {
+      "id": 360,
+      "titulo": "Selo de Unidade Final",
+      "texto": "Pai, selamos esta intercessão pedindo que a paz de Cristo seja o árbitro em nosso meio. Que sejamos conhecidos como o povo do amor. Amém.",
+      "tags": ["selamento", "paz", "finalização"]
+    }
+  ]
+}

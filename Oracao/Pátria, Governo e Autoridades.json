@@ -1,0 +1,126 @@
+{
+  "lote": 17,
+  "tema_principal": "Pátria, Governo e Autoridades",
+  "oracoes": [
+    {
+      "id": 321,
+      "titulo": "Oração pela Nossa Nação",
+      "texto": "Senhor, clamamos pela nossa pátria. Que a Tua paz reine em nossas fronteiras e que o Brasil (ou minha nação) seja uma terra onde o Teu nome é honrado e a justiça prevalece.",
+      "tags": ["nação", "pátria", "intercessão"]
+    },
+    {
+      "id": 322,
+      "titulo": "Sabedoria para os Governantes",
+      "texto": "Pai, dá sabedoria aos governantes, legisladores e juízes. Que eles tomem decisões baseadas na ética, no temor a Ti e no bem-estar de todo o povo, sem egoísmo.",
+      "tags": ["política", "governo", "sabedoria"]
+    },
+    {
+      "id": 323,
+      "titulo": "Pela Justiça nos Tribunais",
+      "texto": "Deus, Tu és o justo Juiz. Pedimos que a corrupção seja exposta e que a justiça seja feita com imparcialidade em todas as instâncias do nosso judiciário.",
+      "tags": ["justiça", "tribunais", "verdade"]
+    },
+    {
+      "id": 324,
+      "titulo": "Libertação da Corrupção",
+      "texto": "Senhor, limpa nossa política de toda ganância e desvio de conduta. Que se levantem homens e mulheres íntegros que amem a verdade mais do que o poder.",
+      "tags": ["corrupção", "integridade", "mudança"]
+    },
+    {
+      "id": 325,
+      "titulo": "Proteção para a Segurança Pública",
+      "texto": "Pai, guarda nossos policiais e forças de segurança. Que eles tenham discernimento e proteção divina no combate ao crime, voltando para casa em paz todos os dias.",
+      "tags": ["segurança", "polícia", "proteção"]
+    },
+    {
+      "id": 326,
+      "titulo": "Pela Economia do País",
+      "texto": "Deus, abençoa a economia da nossa nação. Que haja geração de empregos, controle da inflação e que os recursos cheguem aos que mais precisam, combatendo a miséria.",
+      "tags": ["economia", "emprego", "provisão"]
+    },
+    {
+      "id": 327,
+      "titulo": "Oração pela Paz Social",
+      "texto": "Senhor, remove o espírito de divisão, ódio e intolerância das nossas ruas. Que o povo aprenda a dialogar com respeito e que a violência urbana retroceda.",
+      "tags": ["paz", "sociedade", "união"]
+    },
+    {
+      "id": 328,
+      "titulo": "Pela Saúde Pública e Hospitais",
+      "texto": "Pai, visita nossos hospitais públicos. Que os doentes sejam bem assistidos, que não faltem remédios e que os profissionais da saúde tenham força e recursos para trabalhar.",
+      "tags": ["saúde", "hospitais", "cuidado"]
+    },
+    {
+      "id": 329,
+      "titulo": "Educação e Valores nas Escolas",
+      "texto": "Deus, abençoa o sistema de ensino. Que nossas escolas sejam lugares de aprendizado seguro, livres de ideologias destrutivas e repletas de valores morais e éticos.",
+      "tags": ["educação", "escola", "futuro"]
+    },
+    {
+      "id": 330,
+      "titulo": "Conversão das Autoridades",
+      "texto": "Senhor, revela-Te aos que estão no poder. Que presidentes, governadores e prefeitos tenham um encontro real Contigo e reconheçam que a autoridade deles vem de Ti.",
+      "tags": ["salvação", "autoridades", "evangelismo"]
+    },
+    {
+      "id": 331,
+      "titulo": "Pelas Zonas Rurais e Agricultores",
+      "texto": "Pai, abençoa o campo. Que a chuva venha no tempo certo, que as colheitas sejam abundantes e que o trabalho do agricultor seja valorizado e protegido.",
+      "tags": ["campo", "agricultura", "alimento"]
+    },
+    {
+      "id": 332,
+      "titulo": "Oração pelas Grandes Metrópoles",
+      "texto": "Senhor, olha para as nossas capitais. Que a criminalidade diminua e que as cidades sejam projetadas para a dignidade humana e não apenas para o lucro.",
+      "tags": ["cidade", "urbanismo", "paz"]
+    },
+    {
+      "id": 333,
+      "titulo": "Contra Desastres Naturais",
+      "texto": "Deus, protege nossa terra de tempestades devastadoras, secas extremas ou qualquer catástrofe. Que a Tua mão guarde nossa geografia e nosso povo.",
+      "tags": ["natureza", "proteção", "clima"]
+    },
+    {
+      "id": 334,
+      "titulo": "Pela Liberdade de Culto",
+      "texto": "Pai, garante que nossa nação continue livre para pregar o evangelho. Que nenhuma lei impeça a Igreja de adorar a Ti e anunciar a Tua Palavra com liberdade.",
+      "tags": ["liberdade", "igreja", "lei"]
+    },
+    {
+      "id": 335,
+      "titulo": "Oração pelos Menos Favorecidos",
+      "texto": "Senhor, move o coração dos governantes para políticas que realmente ajudem os órfãos, viúvas e moradores de rua. Que a fome seja erradicada da nossa terra.",
+      "tags": ["social", "fome", "compaixão"]
+    },
+    {
+      "id": 336,
+      "titulo": "Pela Ética nos Meios de Comunicação",
+      "texto": "Deus, que a imprensa e as mídias da nossa nação se comprometam com a verdade. Afasta o espírito da mentira e das manipulações que confundem o povo.",
+      "tags": ["verdade", "mídia", "imprensa"]
+    },
+    {
+      "id": 337,
+      "titulo": "Pelos Povos Originários e Minorias",
+      "texto": "Pai, pedimos justiça e proteção para os povos indígenas e comunidades vulneráveis. Que seus direitos sejam respeitados e que a Tua luz chegue a cada aldeia.",
+      "tags": ["justiça", "minorias", "direitos"]
+    },
+    {
+      "id": 338,
+      "titulo": "Pelo Futuro das Próximas Gerações",
+      "texto": "Senhor, que não entreguemos uma nação destruída aos nossos filhos. Que plantemos hoje sementes de honestidade e fé para uma colheita bendita amanhã.",
+      "tags": ["gerações", "esperança", "futuro"]
+    },
+    {
+      "id": 339,
+      "titulo": "Oração de Humildade Nacional",
+      "texto": "Deus, confessamos como nação que temos falhado. Perdoa nossa idolatria e rebeldia. Se o Teu povo se humilhar e orar, Tu sararás a nossa terra.",
+      "tags": ["arrependimento", "avivamento", "cura da terra"]
+    },
+    {
+      "id": 340,
+      "titulo": "Selo de Benção sobre a Bandeira",
+      "texto": "Pai, abençoamos nossa bandeira e nosso povo. Que a nossa terra seja chamada de 'Bendita do Senhor' e que a luz do Evangelho brilhe de norte a sul. Amém.",
+      "tags": ["benção", "profético", "finalização"]
+    }
+  ]
+}
